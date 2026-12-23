@@ -1,9 +1,9 @@
 <p align="center">
-  <img src=".github/banner.png" alt="RunCat Neo Runners" width="100%">
+  <a href="https://jihooni97.github.io/RunCat-Neo-Runners/"><img src=".github/banner.png" alt="RunCat Neo Runners" width="100%"></a>
 </p>
 <p align="center">
   <strong>맥 메뉴 막대에서 펼쳐지는 다섯 편의 짧은 애니메이션</strong><br>
-  <a href="README.md">English</a> · <b>한국어</b> &nbsp;·&nbsp; <a href="#설치-방법">설치 방법</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/tag/v1.0.0">전체 다운로드 목록</a>
+  <a href="https://jihooni97.github.io/RunCat-Neo-Runners/"><b>갤러리 열기 ↗</b></a> &nbsp;·&nbsp; <a href="README.md">English</a> · <b>한국어</b> &nbsp;·&nbsp; <a href="#설치-방법">설치 방법</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/tag/v1.0.0">전체 다운로드 목록</a>
 </p>
 
 ## UFO의 두 번의 납치 시도

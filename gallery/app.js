@@ -1,0 +1,150 @@
+'use strict';
+const $ = selector => document.querySelector(selector);
+const icon = name => `<svg aria-hidden="true"><use href="#${name}"/></svg>`;
+const release = 'https://github.com/Jihooni97/RunCat-Neo-Runners/releases/download/v1.0.0/';
+const runners = [
+  ['catnap', 'ufo', 'UFO와 고양이', 'Catnap', '치즈 고양이가 우주로 떠나요.', 'An orange tabby takes an unexpected trip.'],
+  ['heavyhog', 'ufo', '돼지가 너무 무거워', 'Heavy Hog', '돼지는 그대로, UFO만 쿵!', 'The pig stays put. The saucer comes down.'],
+  ['winterlight', 'winter', '오로라 산장', 'Aurora Cabin', '눈 덮인 산장 위로 오로라가 일렁여요.', 'A warm window under the northern lights.'],
+  ['snowglow', 'winter', '눈과 별똥별', 'Snow and Starlight', '푸른 눈밭 위로 별똥별이 스쳐요.', 'Golden trails over blue snowdrifts.'],
+  ['snowfall', 'winter', '눈과 유성의 밤', 'Snow and Meteors', '까만 밤하늘에서 함박눈이 내려요.', 'Big snowflakes against a black sky.']
+].map(([id, group, ko, en, krText, enText]) => {
+  const image = new Image();
+  image.onload = () => draw();
+  image.src = 'gallery/' + id + '.png';
+  return {id, group, ko, en, krText, enText, image};
+});
+const words = {
+  ko: {
+    tagline:'Mac 메뉴 막대에서 펼쳐지는 작은 픽셀 애니메이션',
+    guide:'설치 방법', all:'전체', winter:'겨울밤', ufo:'UFO', groups:'러너 종류',
+    pause:'모두 일시정지', play:'모두 재생', stop:'일시정지', start:'재생', close:'닫기',
+    preview:'미리보기', download:'ZIP 다운로드', actual:'메뉴 막대 크기', size:'72 × 36 px · 30 프레임',
+    feedback:'러너 제안 및 오류 제보 ↗', unofficial:'비공식 러너 갤러리',
+    steps:[
+      'Mac에 <a href="https://apps.apple.com/kr/app/runcat-neo/id6757801838">RunCat Neo</a>를 설치하고 원하는 러너의 <b>ZIP</b>을 다운로드하세요. 압축은 풀지 마세요.',
+      '메뉴 막대에서 RunCat Neo를 열고 <b>설정 → 러너 → 사용자 설정 러너</b>로 이동하세요.',
+      '<b>사용자 설정 러너 추가</b> 옆의 화살표를 눌러 <b>ZIP에서 가져오기</b>를 선택하세요.',
+      '받은 ZIP을 열어 미리보기를 확인한 뒤 저장하세요. 목록에서 새 러너를 선택하면 끝이에요.'
+    ], tip:'ZIP 대신 폴더가 보이나요? 브라우저에서 자동 압축 해제를 끄고 다시 다운로드하세요.'
+  },
+  en: {
+    tagline:'Tiny pixel animations for your Mac menu bar.',
+    guide:'How to install', all:'All', winter:'Winter nights', ufo:'UFO', groups:'Runner categories',
+    pause:'Pause all', play:'Play all', stop:'Pause', start:'Play', close:'Close',
+    preview:'Preview', download:'Download ZIP', actual:'Menu bar size', size:'72 × 36 px · 30 frames',
+    feedback:'Ideas and feedback ↗', unofficial:'Unofficial runner gallery',
+    steps:[
+      'Install <a href="https://apps.apple.com/app/id6757801838">RunCat Neo</a> on your Mac. Download a runner <b>ZIP</b> and keep it zipped.',
+      'Open RunCat Neo in your menu bar and go to <b>Settings → Runner → Custom Runners</b>.',
+      'Click the arrow next to <b>Add Custom Runner</b> and choose <b>Import from ZIP</b>.',
+      'Open your ZIP, check the preview and save it. Select the new runner from the list.'
+    ], tip:'Got a folder instead? Disable automatic extraction in your browser and download the ZIP again.'
+  }
+};
+const modal = $('#modal');
+const lang = $('#language');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+let locale = navigator.language.startsWith('ko') ? 'ko' : 'en';
+try { locale = localStorage.getItem('gallery-language') === 'en' ? 'en' :
+               localStorage.getItem('gallery-language') === 'ko' ? 'ko' : locale; } catch {}
+let group='all', playing=!reduced.matches, frame=0, current=null, previewFrame=0, previewPlaying=false;
+const tr = key => words[locale][key];
+const caption = r => locale==='ko' ? r.krText : r.enText;
+const screen = id => `<canvas data-id="${id}" width="72" height="36" aria-hidden="true"></canvas>`;
+function draw() {
+  document.querySelectorAll('canvas[data-id]').forEach(canvas=>{
+    const r=runners.find(item=>item.id===canvas.dataset.id);
+    if(!r.image.naturalWidth) return;
+    const index=canvas.closest('dialog') ? previewFrame : frame;
+    const ctx=canvas.getContext('2d');
+    ctx.clearRect(0,0,72,36);
+    ctx.drawImage(r.image,72*index,0,72,36,0,0,72,36);
+  });
+}
+function updateMotion(){
+  const label=tr(playing?'pause':'play');
+  $('#motion').innerHTML=icon(playing?'pause':'play')+'<span>'+label+'</span>';
+  $('#motion').setAttribute('aria-label',label);
+  document.body.classList.toggle('stopped',!playing||modal.open);
+}
+function gallery(){
+  document.documentElement.lang=locale;
+  lang.value=locale;
+  $('#current-lang').textContent=lang.selectedOptions[0].text;
+  document.querySelectorAll('[data-t]').forEach(el=>el.textContent=tr(el.dataset.t));
+  $('.filters').setAttribute('aria-label',tr('groups'));
+  $('.filters').innerHTML=['all','ufo','winter'].map(g=>{
+    const count=runners.filter(r=>g==='all'||r.group===g).length;
+    return `<button data-group="${g}" aria-pressed="${g===group}">${tr(g)}<span>${count}</span></button>`;
+  }).join('');
+  $('.grid').innerHTML=runners.filter(r=>group==='all'||r.group===group).map(r=>`
+    <article>
+      <button class="preview ${r.id}" data-open="${r.id}" aria-label="${r[locale]} · ${tr('preview')}">
+        ${screen(r.id)}<span class="expand">${icon('expand')}</span>
+      </button>
+      <div class="details">
+        <div><h2>${r[locale]}</h2><p>${caption(r)}</p></div>
+        <a class="download" aria-label="${r[locale]} · ${tr('download')}" href="${release+r.id}.zip">${icon('download')} ZIP</a>
+      </div>
+    </article>`).join('');
+  updateMotion();
+  draw();
+}
+function openPanel(html){
+  $('.dismiss').setAttribute('aria-label',tr('close'));
+  $('#content').innerHTML=html;
+  modal.showModal();
+  modal.scrollTop=0;
+  updateMotion();
+}
+function preview(r) {
+  current=r;
+  previewFrame=0;
+  previewPlaying=playing;
+  openPanel(`
+    <h2 id="heading">${r[locale]}</h2><p class="caption">${caption(r)}</p>
+    <div class="preview ${r.id}">${screen(r.id)}</div>
+    <div class="controls"><span>${tr('size')}</span><button class="playback"></button></div>
+    <div class="caption">${tr('actual')}</div>
+    <div class="menubar">${screen(r.id)}${icon('wifi')}${icon('battery')} 9:41</div>
+    <a class="primary" href="${release+r.id}.zip">${icon('download')} ${tr('download')}</a>`);
+  const toggle=$('.playback');
+  const label=()=>toggle.innerHTML=icon(previewPlaying?'pause':'play')+tr(previewPlaying?'stop':'start');
+  toggle.onclick=()=>{previewPlaying=!previewPlaying;label();};
+  label();
+  draw();
+}
+$('#guide').onclick=()=>openPanel(`<h2 id="heading">${tr('guide')}</h2><ol>${tr('steps').map(step=>'<li><span>'+step+'</span></li>').join('')}</ol><p class="note">${tr('tip')}</p>`);
+$('.dismiss').onclick=()=>modal.close();
+modal.onclick=e=>{if(e.target===modal) modal.close();};
+modal.onclose=()=>{current=null;updateMotion();};
+lang.onchange=()=>{
+  locale=lang.value;
+  try {localStorage.setItem('gallery-language',locale);} catch {}
+  gallery();
+};
+$('.filters').onclick=e=>{
+  const button=e.target.closest('button');
+  if(!button)return;
+  group=button.dataset.group;
+  gallery();
+  $('.filters [aria-pressed=true]').focus({preventScroll:true});
+};
+$('.grid').onclick=e=>{
+  const button=e.target.closest('[data-open]');
+  if(button) preview(runners.find(r=>r.id===button.dataset.open));
+};
+$('#motion').onclick=()=>{playing=!playing;updateMotion();};
+gallery();
+setInterval(()=>{
+  if(document.hidden)return;
+  if(modal.open){
+    if(!current||!previewPlaying)return;
+    previewFrame=(previewFrame+1)%30;
+  }else{
+    if(!playing)return;
+    frame=(frame+1)%30;
+  }
+  draw();
+},125);

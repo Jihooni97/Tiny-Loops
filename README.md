@@ -1,9 +1,9 @@
 <p align="center">
-  <img src=".github/banner.png" alt="RunCat Neo Runners" width="100%">
+  <a href="https://jihooni97.github.io/RunCat-Neo-Runners/"><img src=".github/banner.png" alt="RunCat Neo Runners" width="100%"></a>
 </p>
 <p align="center">
   <strong>Five tiny animations for your Mac menu bar</strong><br>
-  <b>English</b> · <a href="README.ko.md">한국어</a> &nbsp;·&nbsp; <a href="#installation">Installation</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/tag/v1.0.0">All downloads</a>
+  <a href="https://jihooni97.github.io/RunCat-Neo-Runners/"><b>Open gallery ↗</b></a> &nbsp;·&nbsp; <b>English</b> · <a href="README.ko.md">한국어</a> &nbsp;·&nbsp; <a href="#installation">Installation</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/tag/v1.0.0">All downloads</a>
 </p>
 
 ## Two close encounters
