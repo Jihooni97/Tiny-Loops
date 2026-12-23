@@ -1,7 +1,7 @@
 'use strict';
 const $ = selector => document.querySelector(selector);
 const icon = name => `<svg aria-hidden="true"><use href="#${name}"/></svg>`;
-const release = 'https://github.com/Jihooni97/RunCat-Neo-Runners/releases/download/v1.0.0/';
+const release = 'https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/';
 const runners = [
   ['catnap', 'ufo', 'UFO와 고양이', 'Catnap', '치즈 고양이가 우주로 떠나요.', 'An orange tabby takes an unexpected trip.'],
   ['heavyhog', 'ufo', '돼지가 너무 무거워', 'Heavy Hog', '돼지는 그대로, UFO만 쿵!', 'The pig stays put. The saucer comes down.'],

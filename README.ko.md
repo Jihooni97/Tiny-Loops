@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://jihooni97.github.io/RunCat-Neo-Runners/"><img src=".github/banner.png" alt="Tiny Loops" width="100%"></a>
+  <a href="https://jihooni97.github.io/Tiny-Loops/"><img src=".github/banner.png" alt="Tiny Loops" width="100%"></a>
 </p>
 <p align="center">
   <strong>당신의 메뉴 막대에 작은 즐거움을.</strong><br>
   Tiny Loops는 Mac 메뉴 막대를 꾸미는 <a href="https://github.com/runcat-dev/RunCatNeo">RunCat Neo</a>용 비공식 픽셀 러너 모음입니다.
 </p>
 <p align="center">
-  <a href="https://jihooni97.github.io/RunCat-Neo-Runners/"><b>갤러리 열기 ↗</b></a> &nbsp;·&nbsp; <a href="README.md">English</a> · <b>한국어</b> &nbsp;·&nbsp; <a href="#설치-방법">설치 방법</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/tag/v1.0.0">전체 다운로드 목록</a>
+  <a href="https://jihooni97.github.io/Tiny-Loops/"><b>갤러리 열기 ↗</b></a> &nbsp;·&nbsp; <a href="README.md">English</a> · <b>한국어</b> &nbsp;·&nbsp; <a href="#설치-방법">설치 방법</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">전체 다운로드 목록</a>
 </p>
 
 ## UFO의 두 번의 납치 시도
@@ -17,13 +17,13 @@
   <img width="360" src="runcat-catnap/catnap-preview.png" alt="UFO와 고양이"><br>
   <strong>UFO와 고양이</strong><br>
   <sub>치즈 고양이가 앞발을 허우적대며 떠올라요.</sub><br><br>
-  <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/download/v1.0.0/catnap.zip"><strong>↓ ZIP 다운로드</strong></a>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/catnap.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
 <td align="center" width="50%">
   <img width="360" src="runcat-heavyhog/heavyhog-preview.png" alt="돼지가 너무 무거워"><br>
   <strong>돼지가 너무 무거워</strong><br>
   <sub>돼지는 꼼짝 않고 UFO만 쿵 떨어져요.</sub><br><br>
-  <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/download/v1.0.0/heavyhog.zip"><strong>↓ ZIP 다운로드</strong></a>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/heavyhog.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
 </tr>
 </table>
@@ -46,19 +46,19 @@
   <img width="360" src="runcat-winterlight/winterlight-preview.png" alt="오로라 산장"><br>
   <strong>오로라 산장</strong><br>
   <sub>오로라 아래 산장에 불이 켜져요.</sub><br><br>
-  <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/download/v1.0.0/winterlight.zip"><strong>↓ ZIP 다운로드</strong></a>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/winterlight.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
 <td align="center" width="33%">
   <img width="360" src="runcat-snowglow/snowglow-preview.png" alt="눈과 별똥별"><br>
   <strong>눈과 별똥별</strong><br>
   <sub>푸른 눈밭 위로 금빛 꼬리가 흘러요.</sub><br><br>
-  <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/download/v1.0.0/snowglow.zip"><strong>↓ ZIP 다운로드</strong></a>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/snowglow.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
 <td align="center" width="33%">
   <img width="360" src="runcat-snowfall/snowfall-preview.png" alt="눈과 유성의 밤"><br>
   <strong>눈과 유성의 밤</strong><br>
   <sub>까만 밤하늘에서 함박눈이 쌓여요.</sub><br><br>
-  <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/download/v1.0.0/snowfall.zip"><strong>↓ ZIP 다운로드</strong></a>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/snowfall.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
 </tr>
 </table>
@@ -88,4 +88,4 @@ python3 runcat-snowfall/make_snowfall.py
 
 ---
 
-[아이디어나 오류 제보](https://github.com/Jihooni97/RunCat-Neo-Runners/issues) · Tiny Loops는 RunCat Neo 개발팀과 제휴하지 않은 독립 프로젝트입니다.
+[아이디어나 오류 제보](https://github.com/Jihooni97/Tiny-Loops/issues) · Tiny Loops는 RunCat Neo 개발팀과 제휴하지 않은 독립 프로젝트입니다.
