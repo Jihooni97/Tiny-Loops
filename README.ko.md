@@ -1,0 +1,88 @@
+<p align="center">
+  <img src=".github/banner.png" alt="RunCat Neo Runners" width="100%">
+</p>
+<p align="center">
+  <strong>맥 메뉴 막대에서 펼쳐지는 다섯 편의 짧은 애니메이션</strong><br>
+  <a href="README.md">English</a> · <b>한국어</b> &nbsp;·&nbsp; <a href="#설치-방법">설치 방법</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/tag/v1.0.0">전체 다운로드 목록</a>
+</p>
+
+## UFO의 두 번의 납치 시도
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-catnap/catnap-preview.png" alt="UFO와 고양이"><br>
+  <strong>UFO와 고양이</strong><br>
+  <sub>치즈 고양이가 앞발을 허우적대며 떠올라요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/download/v1.0.0/catnap.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-heavyhog/heavyhog-preview.png" alt="돼지가 너무 무거워"><br>
+  <strong>돼지가 너무 무거워</strong><br>
+  <sub>돼지는 꼼짝 않고 UFO만 쿵 떨어져요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/download/v1.0.0/heavyhog.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+</tr>
+</table>
+
+두 러너는 배경이 투명해서 메뉴 막대 색이 그대로 비쳐요.
+
+<details>
+<summary>메뉴 막대 크기로 비교하기</summary>
+
+![Catnap](runcat-catnap/catnap-menu.png)
+![Heavy Hog](runcat-heavyhog/heavyhog-menu.png)
+
+</details>
+
+## 겨울밤
+
+<table>
+<tr>
+<td align="center" width="33%">
+  <img width="360" src="runcat-winterlight/winterlight-preview.png" alt="오로라 산장"><br>
+  <strong>오로라 산장</strong><br>
+  <sub>오로라 아래 산장에 불이 켜져요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/download/v1.0.0/winterlight.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="33%">
+  <img width="360" src="runcat-snowglow/snowglow-preview.png" alt="눈과 별똥별"><br>
+  <strong>눈과 별똥별</strong><br>
+  <sub>푸른 눈밭 위로 금빛 꼬리가 흘러요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/download/v1.0.0/snowglow.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="33%">
+  <img width="360" src="runcat-snowfall/snowfall-preview.png" alt="눈과 유성의 밤"><br>
+  <strong>눈과 유성의 밤</strong><br>
+  <sub>까만 밤하늘에서 함박눈이 쌓여요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/download/v1.0.0/snowfall.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+</tr>
+</table>
+
+## 설치 방법
+
+1. [RunCat Neo](https://apps.apple.com/kr/app/runcat-neo/id6757801838)를 열고 위에서 원하는 러너의 **ZIP 다운로드**를 누르세요. 압축은 풀지 마세요.
+2. 메뉴 막대에서 RunCat Neo의 **설정 → 러너 → 사용자 설정 러너**로 이동하세요.
+3. **사용자 설정 러너 추가** 옆의 **⌄**를 눌러 **ZIP에서 가져오기**를 선택하세요.
+4. 받은 ZIP을 열고 편집기에서 미리보기를 확인한 뒤 저장하세요. 러너 목록에서 방금 추가한 러너를 선택하세요.
+
+> **ZIP 대신 폴더가 보이나요?** 브라우저의 자동 압축 해제를 끄고 다시 받으세요. GitHub의 **Code → Download ZIP**은 저장소 전체를 담고 있어 앱에서 가져올 수 없어요.
+
+<details>
+<summary>직접 러너 만들기</summary>
+
+각 ZIP에는 한영 이름이 담긴 `metadata.json`과 72 × 36픽셀 PNG 30장이 들어 있어요. 색상과 동작을 수정하려면 저장소 루트에서 아래 명령을 실행하세요. Python 3.9 이상과 표준 라이브러리만 사용하며, 해당 러너의 프레임과 ZIP, 미리보기를 다시 만듭니다.
+
+```sh
+python3 runcat-catnap/make_catnap.py
+python3 runcat-heavyhog/make_heavyhog.py
+python3 make_winter.py  # winterlight + snowglow
+python3 runcat-snowfall/make_snowfall.py
+```
+
+</details>
+
+---
+
+[아이디어나 오류 제보](https://github.com/Jihooni97/RunCat-Neo-Runners/issues) · [RunCat Neo](https://github.com/runcat-dev/RunCatNeo)를 위해 개인이 만든 비공식 컬렉션입니다.
