@@ -91,34 +91,92 @@ def scene():
 
 
 def logo():
-    # Custom pixel lettering, using a 9-row baseline with a two-row descender.
+    # Share the pixel lettering between the website and the README banner.
     letters = {
-        'R':[126,127,99,99,126,124,110,103,99],
-        'u':[0,0,51,51,51,51,51,63,31],
-        'n':[0,0,62,63,51,51,51,51,51],
-        'e':[0,0,30,63,51,63,48,63,30],
-        'r':[0,0,27,31,28,24,24,24,24],
-        'G':[62,127,99,96,111,111,99,127,62],
-        'a':[0,0,30,31,3,31,51,63,31],
-        'l':[6,6,6,6,6,6,6,7,3],
-        'y':[0,0,51,51,51,51,51,63,31,3,62,60]
+        'T': [255,255,24,24,24,24,24,24,24],
+        'i': [3,0,3,3,3,3,3,3,3],
+        'n': [0,0,62,63,51,51,51,51,51],
+        'y': [0,0,51,51,51,51,51,63,31,3,62,60],
+        'L': [48,48,48,48,48,48,48,63,63],
+        'o': [0,0,30,63,51,51,51,63,30],
+        'p': [0,0,62,63,51,51,51,63,62,48,48,48],
+        's': [0,0,31,63,48,30,3,63,62],
     }
-    out=[]
-    x=0
-    for ch in 'Runner Gallery':
-        if ch==' ':
-            x+=4
+    pixels = {'f5f8ff': [], '67f5d1': []}
+    x = 0
+    for word, color in zip(('Tiny', 'Loops'), pixels):
+        for ch in word:
+            rows = letters[ch]
+            width = max(rows).bit_length()
+            for j, row in enumerate(rows):
+                for i in range(width):
+                    if row & (1 << (width-i-1)):
+                        pixels[color].append((x+i, j))
+            x += width+1
+        x += 4
+    width = x-5
+    paths = []
+    for color, points in pixels.items():
+        d = ''.join(f'M{i} {j}h1v1h-1z' for i, j in points)
+        paths.append(f'<path fill="#{color}" d="{d}"/>')
+    (HERE/'title.svg').write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 12" '
+        f'shape-rendering="crispEdges">{"".join(paths)}</svg>\n')
+    banner(width, pixels)
+
+
+def banner(width, pixels):
+    hog = runpy.run_path(str(ROOT / 'runcat-heavyhog/make_heavyhog.py'))
+    w.W, w.H = 352, 68
+    c = w.Canvas([(0,'090e2b'), (29,'122557'), (53,'3959ad'), (67,'9288df')])
+    rng = random.Random(24)
+    for x in range(w.W):
+        edge = 37 + 6*math.sin(x/18) + 4*math.sin(x/11)
+        color = w.mix(w.rgb('38f4df'), w.rgb('9575ff'), .5+.5*math.sin(x/21))
+        light = (.52+.03*math.cos(x)) * (.16+.84*min(1, abs(x-w.W/2)/100)**2)
+        for y in range(56):
+            c.dot(x, y, color, light*math.exp(-((y-edge)/(15 if y<edge else 3))**2))
+    for _ in range(198):
+        x, y = rng.randrange(w.W), rng.randrange(57)
+        if 76 < x < 276 and 9 < y < 51:
             continue
-        width=max(letters[ch]).bit_length()
-        commands=[]
-        for j,row in enumerate(letters[ch]):
-            for i in range(width):
-                if row & (1<<(width-i-1)):
-                    commands.append(f'M{x+i} {j}h1v1h-1z')
-        fill='#f5f8ff' if x<38 else '#67f5d1'
-        out.append(f'<path fill="{fill}" d="{"".join(commands)}"/>')
-        x+=width+1
-    (HERE/'title.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {x-1} 12" shape-rendering="crispEdges">{"".join(out)}</svg>\n')
+        c.dot(x, y, 'e1f7ff', rng.uniform(.25,1))
+    for x, y in [(9,13),(70,28),(120,6),(203,6),(265,46),(332,27),(161,44),(310,20)]:
+        w.sparkle(c, x, y, .92, 'a0fff7', 2)
+    w.meteor(c, 4, 0, 316, 1, 30, 24, 4)
+    for x in range(0, w.W+3, 3):
+        h = round(rng.randint(5,9)+3*math.sin(x/15))
+        w.tree(c, x, 61-h, h, '162659')
+    for x in range(w.W):
+        h = round(56+1.7*math.sin(x/12)+math.sin(x/5))
+        for y in range(h, w.H):
+            c.dot(x, y, 'd6f6ff' if y==h else '8bace9' if y<62+math.sin(x/14)*2 else '577bd2')
+    for x, h in [(1,29),(14,19),(74,16),(254,15),(284,21),(336,22),(350,35)]:
+        w.fir(c, x, 62-h, h)
+
+    def stamp(grid, x, y):
+        for j, row in enumerate(grid):
+            for i, px in enumerate(row):
+                if px[3]:
+                    c.dot(i+x, j+y, px[:3], px[3]/255)
+
+    for y in range(27, 57):
+        d = y-27
+        for x in range(15, 74):
+            if abs(x-44) < 7+.49*d:
+                c.dot(x, y, '4cffe8', .55-.011*d)
+    stamp(cat['saucer'](9), 22, 12)
+    stamp(cat['cat'](9), 23, 37)
+    stamp(hog['pig'](23), 288, 39)
+
+    left = (w.W - width*3)//2
+    for offset in (3, 0):
+        for color, points in pixels.items():
+            for i, j in points:
+                x, y = left+3*i, 13+3*j+offset
+                for dy in range(3):
+                    c.span(x, x+2, y+dy, '071537' if offset else color)
+    (ROOT/'.github/banner.png').write_bytes(w.encode([c.rows], 4))
 
 
 if __name__=='__main__':

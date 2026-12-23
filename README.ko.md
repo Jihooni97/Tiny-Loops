@@ -1,8 +1,11 @@
 <p align="center">
-  <a href="https://jihooni97.github.io/RunCat-Neo-Runners/"><img src=".github/banner.png" alt="RunCat Neo Runners" width="100%"></a>
+  <a href="https://jihooni97.github.io/RunCat-Neo-Runners/"><img src=".github/banner.png" alt="Tiny Loops" width="100%"></a>
 </p>
 <p align="center">
-  <strong>맥 메뉴 막대에서 펼쳐지는 다섯 편의 짧은 애니메이션</strong><br>
+  <strong>당신의 메뉴 막대에 작은 즐거움을.</strong><br>
+  Tiny Loops는 Mac 메뉴 막대를 꾸미는 <a href="https://github.com/runcat-dev/RunCatNeo">RunCat Neo</a>용 비공식 픽셀 러너 모음입니다.
+</p>
+<p align="center">
   <a href="https://jihooni97.github.io/RunCat-Neo-Runners/"><b>갤러리 열기 ↗</b></a> &nbsp;·&nbsp; <a href="README.md">English</a> · <b>한국어</b> &nbsp;·&nbsp; <a href="#설치-방법">설치 방법</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/RunCat-Neo-Runners/releases/tag/v1.0.0">전체 다운로드 목록</a>
 </p>
 
@@ -85,4 +88,4 @@ python3 runcat-snowfall/make_snowfall.py
 
 ---
 
-[아이디어나 오류 제보](https://github.com/Jihooni97/RunCat-Neo-Runners/issues) · [RunCat Neo](https://github.com/runcat-dev/RunCatNeo)를 위해 개인이 만든 비공식 컬렉션입니다.
+[아이디어나 오류 제보](https://github.com/Jihooni97/RunCat-Neo-Runners/issues) · Tiny Loops는 RunCat Neo 개발팀과 제휴하지 않은 독립 프로젝트입니다.

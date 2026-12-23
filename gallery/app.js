@@ -16,11 +16,12 @@ const runners = [
 });
 const words = {
   ko: {
-    tagline:'Mac 메뉴 막대에서 펼쳐지는 작은 픽셀 애니메이션',
+    collection:'RunCat Neo용 비공식 러너 모음',
+    tagline:'당신의 메뉴 막대에 작은 즐거움을.',
     guide:'설치 방법', all:'전체', winter:'겨울밤', ufo:'UFO', groups:'러너 종류',
     pause:'모두 일시정지', play:'모두 재생', stop:'일시정지', start:'재생', close:'닫기',
     preview:'미리보기', download:'ZIP 다운로드', actual:'메뉴 막대 크기', size:'72 × 36 px · 30 프레임',
-    feedback:'러너 제안 및 오류 제보 ↗', unofficial:'비공식 러너 갤러리',
+    feedback:'러너 제안 및 오류 제보 ↗', unofficial:'RunCat Neo 개발팀과 제휴하지 않은 독립 프로젝트입니다.',
     steps:[
       'Mac에 <a href="https://apps.apple.com/kr/app/runcat-neo/id6757801838">RunCat Neo</a>를 설치하고 원하는 러너의 <b>ZIP</b>을 다운로드하세요. 압축은 풀지 마세요.',
       '메뉴 막대에서 RunCat Neo를 열고 <b>설정 → 러너 → 사용자 설정 러너</b>로 이동하세요.',
@@ -29,11 +30,12 @@ const words = {
     ], tip:'ZIP 대신 폴더가 보이나요? 브라우저에서 자동 압축 해제를 끄고 다시 다운로드하세요.'
   },
   en: {
-    tagline:'Tiny pixel animations for your Mac menu bar.',
+    collection:'Unofficial runners for RunCat Neo',
+    tagline:'Little animations. Big personality.',
     guide:'How to install', all:'All', winter:'Winter nights', ufo:'UFO', groups:'Runner categories',
     pause:'Pause all', play:'Play all', stop:'Pause', start:'Play', close:'Close',
     preview:'Preview', download:'Download ZIP', actual:'Menu bar size', size:'72 × 36 px · 30 frames',
-    feedback:'Ideas and feedback ↗', unofficial:'Unofficial runner gallery',
+    feedback:'Ideas and feedback ↗', unofficial:'Independent project. No affiliation with the RunCat Neo team.',
     steps:[
       'Install <a href="https://apps.apple.com/app/id6757801838">RunCat Neo</a> on your Mac. Download a runner <b>ZIP</b> and keep it zipped.',
       'Open RunCat Neo in your menu bar and go to <b>Settings → Runner → Custom Runners</b>.',
@@ -70,6 +72,7 @@ function updateMotion(){
 }
 function gallery(){
   document.documentElement.lang=locale;
+  document.title='Tiny Loops · '+tr('collection');
   lang.value=locale;
   $('#current-lang').textContent=lang.selectedOptions[0].text;
   document.querySelectorAll('[data-t]').forEach(el=>el.textContent=tr(el.dataset.t));
