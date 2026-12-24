@@ -2,80 +2,80 @@
   <a href="https://jihooni97.github.io/Tiny-Loops/"><img src=".github/banner.png" alt="Tiny Loops" width="100%"></a>
 </p>
 <p align="center">
-  <strong>Little animations. Big personality.</strong><br>
-  Tiny Loops is an unofficial collection of pixel art runners for <a href="https://github.com/runcat-dev/RunCatNeo">RunCat Neo</a> on macOS.
+  <strong>당신의 메뉴 막대에 작은 즐거움을.</strong><br>
+  Tiny Loops는 Mac 메뉴 막대를 꾸미는 <a href="https://github.com/runcat-dev/RunCatNeo">RunCat Neo</a>용 비공식 픽셀 러너 모음입니다.
 </p>
 <p align="center">
-  <a href="https://jihooni97.github.io/Tiny-Loops/"><b>Open gallery ↗</b></a> &nbsp;·&nbsp; <b>English</b> · <a href="README.ko.md">한국어</a> &nbsp;·&nbsp; <a href="#installation">Installation</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">All downloads</a>
+  <a href="https://jihooni97.github.io/Tiny-Loops/"><b>갤러리 열기 ↗</b></a> &nbsp;·&nbsp; <b>한국어</b> · <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="#설치-방법">설치 방법</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">전체 다운로드 목록</a>
 </p>
 
-## Two close encounters
+## UFO의 두 번의 납치 시도
 
 <table>
 <tr>
 <td align="center" width="50%">
-  <img width="360" src="runcat-catnap/catnap-preview.png" alt="Catnap"><br>
-  <strong>Catnap</strong><br>
-  <sub>An orange tabby takes an unexpected trip.</sub><br><br>
-  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/catnap.zip"><strong>↓ Download ZIP</strong></a>
+  <img width="360" src="runcat-catnap/catnap-preview.png" alt="UFO와 고양이"><br>
+  <strong>UFO와 고양이</strong><br>
+  <sub>치즈 고양이가 앞발을 허우적대며 떠올라요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/catnap.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
 <td align="center" width="50%">
-  <img width="360" src="runcat-heavyhog/heavyhog-preview.png" alt="Heavy Hog"><br>
-  <strong>Heavy Hog</strong><br>
-  <sub>The pig stays put. The saucer comes down.</sub><br><br>
-  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/heavyhog.zip"><strong>↓ Download ZIP</strong></a>
+  <img width="360" src="runcat-heavyhog/heavyhog-preview.png" alt="돼지가 너무 무거워"><br>
+  <strong>돼지가 너무 무거워</strong><br>
+  <sub>돼지는 꼼짝 않고 UFO만 쿵 떨어져요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/heavyhog.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
 </tr>
 </table>
 
-Both runners have transparent backgrounds. See them on light and dark menu bars below.
+두 러너는 배경이 투명해서 메뉴 막대 색이 그대로 비쳐요.
 
 <details>
-<summary>Compare at 72 × 36 pixels</summary>
+<summary>메뉴 막대 크기로 비교하기</summary>
 
 ![Catnap](runcat-catnap/catnap-menu.png)
 ![Heavy Hog](runcat-heavyhog/heavyhog-menu.png)
 
 </details>
 
-## Winter nights
+## 겨울밤
 
 <table>
 <tr>
 <td align="center" width="33%">
-  <img width="360" src="runcat-winterlight/winterlight-preview.png" alt="Aurora Cabin"><br>
-  <strong>Aurora Cabin</strong><br>
-  <sub>A warm window under the northern lights.</sub><br><br>
-  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/winterlight.zip"><strong>↓ Download ZIP</strong></a>
+  <img width="360" src="runcat-winterlight/winterlight-preview.png" alt="오로라 산장"><br>
+  <strong>오로라 산장</strong><br>
+  <sub>오로라 아래 산장에 불이 켜져요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/winterlight.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
 <td align="center" width="33%">
-  <img width="360" src="runcat-snowglow/snowglow-preview.png" alt="Snow and Starlight"><br>
-  <strong>Snow and Starlight</strong><br>
-  <sub>Golden trails over blue snowdrifts.</sub><br><br>
-  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/snowglow.zip"><strong>↓ Download ZIP</strong></a>
+  <img width="360" src="runcat-snowglow/snowglow-preview.png" alt="눈과 별똥별"><br>
+  <strong>눈과 별똥별</strong><br>
+  <sub>푸른 눈밭 위로 금빛 꼬리가 흘러요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/snowglow.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
 <td align="center" width="33%">
-  <img width="360" src="runcat-snowfall/snowfall-preview.png" alt="Snow and Meteors"><br>
-  <strong>Snow and Meteors</strong><br>
-  <sub>Chunky snowflakes against a black sky.</sub><br><br>
-  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/snowfall.zip"><strong>↓ Download ZIP</strong></a>
+  <img width="360" src="runcat-snowfall/snowfall-preview.png" alt="눈과 유성의 밤"><br>
+  <strong>눈과 유성의 밤</strong><br>
+  <sub>까만 밤하늘에서 함박눈이 쌓여요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/snowfall.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
 </tr>
 </table>
 
-## Installation
+## 설치 방법
 
-1. Open [RunCat Neo](https://apps.apple.com/app/id6757801838) and choose **Download ZIP** under a runner above. Keep the ZIP intact.
-2. From the menu bar, open **RunCat Neo → Settings → Runner → Custom Runners**.
-3. Click the **⌄** next to **Add Custom Runner** and choose **Import from ZIP**.
-4. Open the downloaded ZIP, check the preview in the editor and save it. Select the new runner from the list.
+1. [RunCat Neo](https://apps.apple.com/kr/app/runcat-neo/id6757801838)를 열고 위에서 원하는 러너의 **ZIP 다운로드**를 누르세요. 압축은 풀지 마세요.
+2. 메뉴 막대에서 RunCat Neo의 **설정 → 러너 → 사용자 설정 러너**로 이동하세요.
+3. **사용자 설정 러너 추가** 옆의 **⌄**를 눌러 **ZIP에서 가져오기**를 선택하세요.
+4. 받은 ZIP을 열고 편집기에서 미리보기를 확인한 뒤 저장하세요. 러너 목록에서 방금 추가한 러너를 선택하세요.
 
-> **Got a folder instead?** Turn off automatic extraction in your browser and download the ZIP again. GitHub’s **Code → Download ZIP** includes the whole repository and cannot be imported as a runner.
+> **ZIP 대신 폴더가 보이나요?** 브라우저의 자동 압축 해제를 끄고 다시 받으세요. GitHub의 **Code → Download ZIP**은 저장소 전체를 담고 있어 앱에서 가져올 수 없어요.
 
 <details>
-<summary>Build the runners from source</summary>
+<summary>직접 러너 만들기</summary>
 
-Each ZIP contains bilingual names in `metadata.json` and 30 PNG frames at 72 × 36 pixels. To change the colors or timing, edit a generator and run it from the repository root. Python 3.9+ is all you need. Each command regenerates its frames, ZIPs and previews.
+각 ZIP에는 한영 이름이 담긴 `metadata.json`과 72 × 36픽셀 PNG 30장이 들어 있어요. 색상과 동작을 수정하려면 저장소 루트에서 아래 명령을 실행하세요. Python 3.9 이상과 표준 라이브러리만 사용하며, 해당 러너의 프레임과 ZIP, 미리보기를 다시 만듭니다.
 
 ```sh
 python3 runcat-catnap/make_catnap.py
@@ -88,4 +88,4 @@ python3 runcat-snowfall/make_snowfall.py
 
 ---
 
-[Suggest a runner or report a bug](https://github.com/Jihooni97/Tiny-Loops/issues) · Tiny Loops is independent and has no affiliation with the RunCat Neo team.
+[아이디어나 오류 제보](https://github.com/Jihooni97/Tiny-Loops/issues) · Tiny Loops는 RunCat Neo 개발팀과 제휴하지 않은 독립 프로젝트입니다.
