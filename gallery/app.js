@@ -3,6 +3,11 @@ const $ = selector => document.querySelector(selector);
 const icon = name => `<svg aria-hidden="true"><use href="#${name}"/></svg>`;
 const release = 'https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/';
 const runners = [
+  ["beatcat", "vol2", "비트냥", "Beat Cat", "박자에 맞춰 고개를 까딱여요.", "A kitten nods along to the beat."],
+  ["kickflip", "vol2", "킥플립 토끼", "Kickflip", "토끼가 뛰면 보드가 한 바퀴 돌아요.", "A bunny flips its board midair."],
+  ["matcha", "vol2", "말차에 퐁당", "Matcha Dip", "말차 라테 속 물범이 빼꼼 고개를 내밀어요.", "A seal peeks out of a matcha latte."],
+  ["pinkline", "vol2", "선셋 드라이브", "Sunset Drive", "분홍 스포츠카가 노을 진 도시를 달려요.", "A pink coupe races past the sunset skyline."],
+  ["moonjelly", "vol2", "달빛 해파리", "Moon Jelly", "푸른빛 해파리가 물방울 사이를 헤엄쳐요.", "A glowing jellyfish drifts among bubbles."],
   ['catnap', 'ufo', 'UFO와 고양이', 'Catnap', '치즈 고양이가 우주로 떠나요.', 'An orange tabby takes an unexpected trip.'],
   ['heavyhog', 'ufo', '돼지가 너무 무거워', 'Heavy Hog', '돼지는 그대로, UFO만 쿵!', 'The pig stays put. The saucer comes down.'],
   ['winterlight', 'winter', '오로라 산장', 'Aurora Cabin', '눈 덮인 산장 위로 오로라가 일렁여요.', 'A warm window under the northern lights.'],
@@ -18,7 +23,7 @@ const words = {
   ko: {
     collection:'RunCat Neo용 비공식 러너 모음',
     tagline:'당신의 메뉴 막대에 작은 즐거움을.',
-    guide:'설치 방법', all:'전체', winter:'겨울밤', ufo:'UFO', groups:'러너 종류',
+    guide:'설치 방법', all:'전체', vol2:'Vol. 2', extra:'기타', winter:'겨울밤', ufo:'UFO', groups:'러너 종류',
     pause:'모두 일시정지', play:'모두 재생', stop:'일시정지', start:'재생', close:'닫기',
     preview:'미리보기', download:'ZIP 다운로드', actual:'메뉴 막대 크기', size:'72 × 36 px · 30 프레임',
     feedback:'러너 제안 및 오류 제보 ↗', unofficial:'RunCat Neo 개발팀과 제휴하지 않은 독립 프로젝트입니다.',
@@ -32,7 +37,7 @@ const words = {
   en: {
     collection:'Unofficial runners for RunCat Neo',
     tagline:'Little animations. Big personality.',
-    guide:'How to install', all:'All', winter:'Winter nights', ufo:'UFO', groups:'Runner categories',
+    guide:'How to install', all:'All', vol2:'Vol. 2', extra:'More', winter:'Winter nights', ufo:'UFO', groups:'Runner categories',
     pause:'Pause all', play:'Play all', stop:'Pause', start:'Play', close:'Close',
     preview:'Preview', download:'Download ZIP', actual:'Menu bar size', size:'72 × 36 px · 30 frames',
     feedback:'Ideas and feedback ↗', unofficial:'Independent project. No affiliation with the RunCat Neo team.',
@@ -77,8 +82,9 @@ function gallery(){
   $('#current-lang').textContent=lang.selectedOptions[0].text;
   document.querySelectorAll('[data-t]').forEach(el=>el.textContent=tr(el.dataset.t));
   $('.filters').setAttribute('aria-label',tr('groups'));
-  $('.filters').innerHTML=['all','ufo','winter'].map(g=>{
+  $('.filters').innerHTML=['all','vol2','ufo','winter','extra'].map(g=>{
     const count=runners.filter(r=>g==='all'||r.group===g).length;
+    if (!count) return '';
     return `<button data-group="${g}" aria-pressed="${g===group}">${tr(g)}<span>${count}</span></button>`;
   }).join('');
   $('.grid').innerHTML=runners.filter(r=>group==='all'||r.group===group).map(r=>`

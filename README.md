@@ -9,6 +9,50 @@
   <a href="https://jihooni97.github.io/Tiny-Loops/"><b>갤러리 열기 ↗</b></a> &nbsp;·&nbsp; <b>한국어</b> · <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="#설치-방법">설치 방법</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">전체 다운로드 목록</a>
 </p>
 
+## Vol. 2 · 새 러너
+
+<table>
+<tr>
+<td align="center" width="33%">
+  <img width="360" src="runcat-beatcat/beatcat-preview.png" alt="비트냥"><br>
+  <strong>비트냥</strong><br>
+  <sub>박자에 맞춰 고개를 까딱여요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/beatcat.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="33%">
+  <img width="360" src="runcat-kickflip/kickflip-preview.png" alt="킥플립 토끼"><br>
+  <strong>킥플립 토끼</strong><br>
+  <sub>토끼가 뛰면 보드가 한 바퀴 돌아요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/kickflip.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="33%">
+  <img width="360" src="runcat-matcha/matcha-preview.png" alt="말차에 퐁당"><br>
+  <strong>말차에 퐁당</strong><br>
+  <sub>말차 라테 속 물범이 빼꼼 고개를 내밀어요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/matcha.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-pinkline/pinkline-preview.png" alt="선셋 드라이브"><br>
+  <strong>선셋 드라이브</strong><br>
+  <sub>분홍 스포츠카가 노을 진 도시를 달려요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/pinkline.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-moonjelly/moonjelly-preview.png" alt="달빛 해파리"><br>
+  <strong>달빛 해파리</strong><br>
+  <sub>푸른빛 해파리가 물방울 사이를 헤엄쳐요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/moonjelly.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+</tr>
+</table>
+
+선셋 드라이브에는 도시 배경이 있고, 나머지 네 러너는 메뉴 막대 색이 비치는 투명 배경이에요.
+
 ## UFO의 두 번의 납치 시도
 
 <table>
@@ -75,7 +119,16 @@
 <details>
 <summary>직접 러너 만들기</summary>
 
-각 ZIP에는 한영 이름이 담긴 `metadata.json`과 72 × 36픽셀 PNG 30장이 들어 있어요. 색상과 동작을 수정하려면 저장소 루트에서 아래 명령을 실행하세요. Python 3.9 이상과 표준 라이브러리만 사용하며, 해당 러너의 프레임과 ZIP, 미리보기를 다시 만듭니다.
+각 ZIP에는 한영 이름이 담긴 `metadata.json`과 72 × 36픽셀 PNG 30장이 들어 있어요. 저장소 루트에서 원하는 러너의 명령을 실행하세요.
+
+Vol. 2의 ZIP과 미리보기, 갤러리 이미지를 만들려면 Python 환경에 Pillow를 설치하세요.
+
+```sh
+python3 -m pip install "Pillow>=10"
+python3 make_vol2.py
+```
+
+UFO와 겨울밤 러너는 Python 3.9 이상의 표준 라이브러리만 사용해요.
 
 ```sh
 python3 runcat-catnap/make_catnap.py

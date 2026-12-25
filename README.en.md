@@ -9,6 +9,50 @@
   <a href="https://jihooni97.github.io/Tiny-Loops/"><b>Open gallery ↗</b></a> &nbsp;·&nbsp; <a href="README.md">한국어</a> · <b>English</b> &nbsp;·&nbsp; <a href="#installation">Installation</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">All downloads</a>
 </p>
 
+## Vol. 2 · New arrivals
+
+<table>
+<tr>
+<td align="center" width="33%">
+  <img width="360" src="runcat-beatcat/beatcat-preview.png" alt="Beat Cat"><br>
+  <strong>Beat Cat</strong><br>
+  <sub>A kitten nods along to the beat.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/beatcat.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" width="33%">
+  <img width="360" src="runcat-kickflip/kickflip-preview.png" alt="Kickflip"><br>
+  <strong>Kickflip</strong><br>
+  <sub>A bunny flips its board midair.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/kickflip.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" width="33%">
+  <img width="360" src="runcat-matcha/matcha-preview.png" alt="Matcha Dip"><br>
+  <strong>Matcha Dip</strong><br>
+  <sub>A seal peeks out of a matcha latte.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/matcha.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-pinkline/pinkline-preview.png" alt="Sunset Drive"><br>
+  <strong>Sunset Drive</strong><br>
+  <sub>A pink coupe races past the sunset skyline.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/pinkline.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-moonjelly/moonjelly-preview.png" alt="Moon Jelly"><br>
+  <strong>Moon Jelly</strong><br>
+  <sub>A glowing jellyfish drifts among bubbles.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/moonjelly.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+</tr>
+</table>
+
+Sunset Drive includes a city skyline. The other four runners have transparent backgrounds.
+
 ## Two close encounters
 
 <table>
@@ -75,7 +119,16 @@ Both runners have transparent backgrounds. See them on light and dark menu bars 
 <details>
 <summary>Build the runners from source</summary>
 
-Each ZIP contains bilingual names in `metadata.json` and 30 PNG frames at 72 × 36 pixels. To change the colors or timing, edit a generator and run it from the repository root. Python 3.9+ is all you need. Each command regenerates its frames, ZIPs and previews.
+Each ZIP contains bilingual names in `metadata.json` and 30 PNG frames at 72 × 36 pixels. Run the commands from the repository root.
+
+Install Pillow in your Python environment to regenerate the Vol. 2 ZIPs, previews and gallery images.
+
+```sh
+python3 -m pip install "Pillow>=10"
+python3 make_vol2.py
+```
+
+The UFO and winter runners use only the Python 3.9+ standard library.
 
 ```sh
 python3 runcat-catnap/make_catnap.py

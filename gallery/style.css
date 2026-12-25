@@ -39,7 +39,8 @@ h1 img{width:min(100%,512px);display:block;filter:drop-shadow(0 5px 0 #080f26)}
 @keyframes levitate{50%{transform:translateY(-9px)}}
 .stopped .encounter img{animation-play-state:paused}
 .toolbar{padding:28px 0 22px;gap:10px}
-.filters{gap:8px}
+.filters{gap:8px;flex-wrap:wrap}
+.filters button{white-space:nowrap}
 .filters button,.playback{color:#bfcae0;font-size:14px;font-weight:600;padding:9px 18px;border-radius:99px;border:1px solid var(--line);background:#12192f}
 .filters button:hover,.playback:hover{border-color:#6d7c9d}
 .filters button[aria-pressed=true]{background:var(--mint);color:#0a2024;border-color:var(--mint)}
@@ -51,10 +52,14 @@ article{border-radius:17px;background:var(--card);border:1px solid var(--line);o
 article:hover{border-color:#526385}
 .preview{display:grid;place-items:center;width:100%;aspect-ratio:2;position:relative;overflow:hidden;isolation:isolate}
 .preview:focus-visible{outline-offset:-4px}
-.catnap,.heavyhog{--base:#222d4e;background-color:var(--base);background-image:conic-gradient(from 90deg,#ffffff07 25%,transparent 0 50%,#ffffff07 0 75%,transparent 0);background-size:32px 32px}
+.beatcat,.kickflip,.matcha,.moonjelly,.catnap,.heavyhog{--base:#222d4e;background-color:var(--base);background-image:conic-gradient(from 90deg,#ffffff07 25%,transparent 0 50%,#ffffff07 0 75%,transparent 0);background-size:32px 32px}
 .heavyhog{--base:#392744}
+.beatcat{--base:#322955}
+.kickflip{--base:#253851}
+.matcha{--base:#32403e}
+.moonjelly{--base:#152c51}
 canvas{width:100%;image-rendering:pixelated;display:block}
-.catnap canvas,.heavyhog canvas{width:78%}
+.beatcat canvas,.kickflip canvas,.matcha canvas,.moonjelly canvas,.catnap canvas,.heavyhog canvas{width:78%}
 .expand{display:grid;place-items:center;position:absolute;top:12px;right:12px;border-radius:8px;width:30px;height:30px;color:white;background:#080d21a8;opacity:0;transition:opacity .14s}
 .preview:hover .expand,.preview:focus-visible .expand{opacity:1}
 .details{gap:10px;padding:19px 19px 20px}
@@ -127,9 +132,16 @@ body:has(dialog[open]){overflow:hidden}
   .expand{opacity:.82}
   footer.wrap{margin-top:36px}
 }
+@media(max-width:465px){
+  .toolbar{gap:5px}
+  .filters{gap:4px}
+  .filters button{padding:9px 8px;font-size:12px}
+  .filters button:not([data-group=all]) span{display:none}
+  #motion{min-width:30px}
+}
 @media(max-width:370px){
   .encounter{right:0;width:98px;height:116px}
-  .filters button{padding:8px;font-size:12px}
+  .filters button{padding:8px 6px}
   .primary{gap:6px;padding:0 11px}
 }
 @media(min-width:1700px){
