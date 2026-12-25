@@ -9,6 +9,41 @@
   <a href="https://jihooni97.github.io/Tiny-Loops/"><b>Open gallery ↗</b></a> &nbsp;·&nbsp; <a href="README.md">한국어</a> · <b>English</b> &nbsp;·&nbsp; <a href="#installation">Installation</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">All downloads</a>
 </p>
 
+## Beyond Reality
+
+Compare the golden glow against a black sky with the swirling violet nebula. Planet Fishing has a transparent background. [View all four in the gallery ↗](https://jihooni97.github.io/Tiny-Loops/#beyond)
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-aureole/aureole-preview.png" alt="Golden Halo"><br>
+  <strong>Golden Halo</strong><br>
+  <sub>A golden disk bends around a black hole.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/aureole.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-event-horizon/event-horizon-preview.png" alt="Event Horizon"><br>
+  <strong>Event Horizon</strong><br>
+  <sub>Starlight spirals into the dark.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/event-horizon.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-cloud-whale/cloud-whale-preview.png" alt="Cloud Whale"><br>
+  <strong>Cloud Whale</strong><br>
+  <sub>A whale spouts stars above the clouds.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/cloud-whale.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-planet-fishing/planet-fishing-preview.png" alt="Planet Fishing"><br>
+  <strong>Planet Fishing</strong><br>
+  <sub>An alien reels in Earth from the Moon.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/planet-fishing.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+</tr>
+</table>
+
 ## Eclipse · Solar and lunar eclipses
 
 Choose the lake scene for a mountain skyline and reflections, or the clear version for a transparent background. [Compare all four in the gallery ↗](https://jihooni97.github.io/Tiny-Loops/#eclipse)
@@ -156,10 +191,11 @@ Both runners have transparent backgrounds. See them on light and dark menu bars 
 
 Each ZIP contains bilingual names in `metadata.json` and 30 PNG frames at 72 × 36 pixels. Run the commands from the repository root.
 
-To rebuild the four eclipse runners, use Python 3.10+ with NumPy and Pillow.
+To rebuild the Beyond Reality and Eclipse runners, use Python 3.10+ with NumPy and Pillow.
 
 ```sh
 python3 -m pip install numpy "Pillow>=10"
+python3 make_beyond.py
 python3 make_eclipse.py
 ```
 

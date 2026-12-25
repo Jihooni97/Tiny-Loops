@@ -9,6 +9,41 @@
   <a href="https://jihooni97.github.io/Tiny-Loops/"><b>갤러리 열기 ↗</b></a> &nbsp;·&nbsp; <b>한국어</b> · <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="#설치-방법">설치 방법</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">전체 다운로드 목록</a>
 </p>
 
+## Beyond Reality · 공상과학
+
+검은 하늘과 보랏빛 성운, 두 배경에서 블랙홀을 비교해 보세요. 외계인의 지구 낚시는 배경이 투명해요. [갤러리에서 4종 보기 ↗](https://jihooni97.github.io/Tiny-Loops/#beyond)
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-aureole/aureole-preview.png" alt="금빛 블랙홀"><br>
+  <strong>금빛 블랙홀</strong><br>
+  <sub>검은 하늘에 금빛 원반이 휘어져요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/aureole.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-event-horizon/event-horizon-preview.png" alt="블랙홀"><br>
+  <strong>블랙홀</strong><br>
+  <sub>별빛이 소용돌이 속으로 빨려 들어가요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/event-horizon.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-cloud-whale/cloud-whale-preview.png" alt="하늘을 나는 고래"><br>
+  <strong>하늘을 나는 고래</strong><br>
+  <sub>고래가 노을빛 구름 위로 별을 뿜어요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/cloud-whale.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-planet-fishing/planet-fishing-preview.png" alt="외계인의 지구 낚시"><br>
+  <strong>외계인의 지구 낚시</strong><br>
+  <sub>달에 앉은 외계인이 지구를 낚아 올려요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/planet-fishing.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+</tr>
+</table>
+
 ## Eclipse · 일식과 월식
 
 풍경 버전은 산과 호수를 함께 담았어요. 투명 버전은 메뉴 막대 위에 해와 달만 떠올라요. [갤러리에서 4종 비교하기 ↗](https://jihooni97.github.io/Tiny-Loops/#eclipse)
@@ -156,10 +191,11 @@
 
 각 ZIP에는 한영 이름이 담긴 `metadata.json`과 72 × 36픽셀 PNG 30장이 들어 있어요. 저장소 루트에서 원하는 러너의 명령을 실행하세요.
 
-일식·월식 4종은 Python 3.10 이상에서 NumPy와 Pillow로 만들어요.
+Beyond Reality와 일식·월식 러너는 Python 3.10 이상에서 NumPy와 Pillow로 만들어요.
 
 ```sh
 python3 -m pip install numpy "Pillow>=10"
+python3 make_beyond.py
 python3 make_eclipse.py
 ```
 
