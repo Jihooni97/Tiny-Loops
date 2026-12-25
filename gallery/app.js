@@ -3,6 +3,10 @@ const $ = selector => document.querySelector(selector);
 const icon = name => `<svg aria-hidden="true"><use href="#${name}"/></svg>`;
 const release = 'https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/';
 const runners = [
+  ["diamond-ring", "eclipse", "개기일식 · 풍경", "Diamond Ring · Lake", "해가 가려지면 호수 위로 코로나가 빛나요.", "A solar corona glows above the lake."],
+  ["blood-moon", "eclipse", "개기월식 · 풍경", "Blood Moon · Lake", "달을 따라 호수도 붉게 물들어요.", "The lake turns red with the Moon."],
+  ["diamond-ring-clear", "eclipse", "개기일식 · 투명", "Diamond Ring · Clear", "햇빛 한 점이 다이아몬드처럼 빛나요.", "The last sliver of sunlight flares like a diamond."],
+  ["blood-moon-clear", "eclipse", "개기월식 · 투명", "Blood Moon · Clear", "지구의 그림자가 달을 붉게 물들여요.", "Earth’s shadow turns the Moon copper red."],
   ["beatcat", "vol2", "비트냥", "Beat Cat", "박자에 맞춰 고개를 까딱여요.", "A kitten nods along to the beat."],
   ["kickflip", "vol2", "킥플립 토끼", "Kickflip", "토끼가 뛰면 보드가 한 바퀴 돌아요.", "A bunny flips its board midair."],
   ["matcha", "vol2", "말차에 퐁당", "Matcha Dip", "말차 라테 속 물범이 빼꼼 고개를 내밀어요.", "A seal peeks out of a matcha latte."],
@@ -23,7 +27,7 @@ const words = {
   ko: {
     collection:'RunCat Neo용 비공식 러너 모음',
     tagline:'당신의 메뉴 막대에 작은 즐거움을.',
-    guide:'설치 방법', all:'전체', vol2:'Vol. 2', extra:'기타', winter:'겨울밤', ufo:'UFO', groups:'러너 종류',
+    guide:'설치 방법', all:'전체', eclipse:'일식·월식', vol2:'Vol. 2', extra:'기타', winter:'겨울밤', ufo:'UFO', groups:'러너 종류',
     pause:'모두 일시정지', play:'모두 재생', stop:'일시정지', start:'재생', close:'닫기',
     preview:'미리보기', download:'ZIP 다운로드', actual:'메뉴 막대 크기', size:'72 × 36 px · 30 프레임',
     feedback:'러너 제안 및 오류 제보 ↗', unofficial:'RunCat Neo 개발팀과 제휴하지 않은 독립 프로젝트입니다.',
@@ -37,7 +41,7 @@ const words = {
   en: {
     collection:'Unofficial runners for RunCat Neo',
     tagline:'Little animations. Big personality.',
-    guide:'How to install', all:'All', vol2:'Vol. 2', extra:'More', winter:'Winter nights', ufo:'UFO', groups:'Runner categories',
+    guide:'How to install', all:'All', eclipse:'Eclipse', vol2:'Vol. 2', extra:'More', winter:'Winter nights', ufo:'UFO', groups:'Runner categories',
     pause:'Pause all', play:'Play all', stop:'Pause', start:'Play', close:'Close',
     preview:'Preview', download:'Download ZIP', actual:'Menu bar size', size:'72 × 36 px · 30 frames',
     feedback:'Ideas and feedback ↗', unofficial:'Independent project. No affiliation with the RunCat Neo team.',
@@ -55,7 +59,8 @@ const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 let locale = navigator.language.startsWith('ko') ? 'ko' : 'en';
 try { locale = localStorage.getItem('gallery-language') === 'en' ? 'en' :
                localStorage.getItem('gallery-language') === 'ko' ? 'ko' : locale; } catch {}
-let group='all', playing=!reduced.matches, frame=0, current=null, previewFrame=0, previewPlaying=false;
+const selectedGroup = () => runners.some(r=>'#'+r.group===location.hash) ? location.hash.slice(1) : 'all';
+let group=selectedGroup(), playing=!reduced.matches, frame=0, current=null, previewFrame=0, previewPlaying=false;
 const tr = key => words[locale][key];
 const caption = r => locale==='ko' ? r.krText : r.enText;
 const screen = id => `<canvas data-id="${id}" width="72" height="36" aria-hidden="true"></canvas>`;
@@ -82,11 +87,12 @@ function gallery(){
   $('#current-lang').textContent=lang.selectedOptions[0].text;
   document.querySelectorAll('[data-t]').forEach(el=>el.textContent=tr(el.dataset.t));
   $('.filters').setAttribute('aria-label',tr('groups'));
-  $('.filters').innerHTML=['all','vol2','ufo','winter','extra'].map(g=>{
+  $('.filters').innerHTML=['all','eclipse','vol2','ufo','winter','extra'].map(g=>{
     const count=runners.filter(r=>g==='all'||r.group===g).length;
     if (!count) return '';
     return `<button data-group="${g}" aria-pressed="${g===group}">${tr(g)}<span>${count}</span></button>`;
   }).join('');
+  $('.grid').dataset.group=group;
   $('.grid').innerHTML=runners.filter(r=>group==='all'||r.group===group).map(r=>`
     <article>
       <button class="preview ${r.id}" data-open="${r.id}" aria-label="${r[locale]} · ${tr('preview')}">
@@ -137,9 +143,14 @@ $('.filters').onclick=e=>{
   const button=e.target.closest('button');
   if(!button)return;
   group=button.dataset.group;
+  history.replaceState(null,'',group==='all' ? location.href.split('#')[0] : '#'+group);
   gallery();
   $('.filters [aria-pressed=true]').focus({preventScroll:true});
 };
+window.addEventListener('hashchange',()=>{
+  group=selectedGroup();
+  gallery();
+});
 $('.grid').onclick=e=>{
   const button=e.target.closest('[data-open]');
   if(button) preview(runners.find(r=>r.id===button.dataset.open));

@@ -9,7 +9,42 @@
   <a href="https://jihooni97.github.io/Tiny-Loops/"><b>Open gallery ↗</b></a> &nbsp;·&nbsp; <a href="README.md">한국어</a> · <b>English</b> &nbsp;·&nbsp; <a href="#installation">Installation</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">All downloads</a>
 </p>
 
-## Vol. 2 · New arrivals
+## Eclipse · Solar and lunar eclipses
+
+Choose the lake scene for a mountain skyline and reflections, or the clear version for a transparent background. [Compare all four in the gallery ↗](https://jihooni97.github.io/Tiny-Loops/#eclipse)
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-diamond-ring/diamond-ring-preview.png" alt="Diamond Ring · Lake"><br>
+  <strong>Diamond Ring · Lake</strong><br>
+  <sub>A solar corona glows above the lake.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/diamond-ring.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-blood-moon/blood-moon-preview.png" alt="Blood Moon · Lake"><br>
+  <strong>Blood Moon · Lake</strong><br>
+  <sub>The lake turns red with the Moon.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/blood-moon.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-diamond-ring-clear/diamond-ring-clear-preview.png" alt="Diamond Ring · Clear"><br>
+  <strong>Diamond Ring · Clear</strong><br>
+  <sub>The last sliver of sunlight flares like a diamond.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/diamond-ring-clear.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-blood-moon-clear/blood-moon-clear-preview.png" alt="Blood Moon · Clear"><br>
+  <strong>Blood Moon · Clear</strong><br>
+  <sub>Earth’s shadow turns the Moon copper red.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/blood-moon-clear.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+</tr>
+</table>
+
+## Vol. 2
 
 <table>
 <tr>
@@ -120,6 +155,13 @@ Both runners have transparent backgrounds. See them on light and dark menu bars 
 <summary>Build the runners from source</summary>
 
 Each ZIP contains bilingual names in `metadata.json` and 30 PNG frames at 72 × 36 pixels. Run the commands from the repository root.
+
+To rebuild the four eclipse runners, use Python 3.10+ with NumPy and Pillow.
+
+```sh
+python3 -m pip install numpy "Pillow>=10"
+python3 make_eclipse.py
+```
 
 Install Pillow in your Python environment to regenerate the Vol. 2 ZIPs, previews and gallery images.
 

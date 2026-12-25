@@ -9,7 +9,42 @@
   <a href="https://jihooni97.github.io/Tiny-Loops/"><b>갤러리 열기 ↗</b></a> &nbsp;·&nbsp; <b>한국어</b> · <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="#설치-방법">설치 방법</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">전체 다운로드 목록</a>
 </p>
 
-## Vol. 2 · 새 러너
+## Eclipse · 일식과 월식
+
+풍경 버전은 산과 호수를 함께 담았어요. 투명 버전은 메뉴 막대 위에 해와 달만 떠올라요. [갤러리에서 4종 비교하기 ↗](https://jihooni97.github.io/Tiny-Loops/#eclipse)
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-diamond-ring/diamond-ring-preview.png" alt="개기일식 · 풍경"><br>
+  <strong>개기일식 · 풍경</strong><br>
+  <sub>해가 가려지면 호수 위로 코로나가 빛나요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/diamond-ring.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-blood-moon/blood-moon-preview.png" alt="개기월식 · 풍경"><br>
+  <strong>개기월식 · 풍경</strong><br>
+  <sub>달을 따라 호수도 붉게 물들어요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/blood-moon.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-diamond-ring-clear/diamond-ring-clear-preview.png" alt="개기일식 · 투명"><br>
+  <strong>개기일식 · 투명</strong><br>
+  <sub>햇빛 한 점이 다이아몬드처럼 빛나요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/diamond-ring-clear.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-blood-moon-clear/blood-moon-clear-preview.png" alt="개기월식 · 투명"><br>
+  <strong>개기월식 · 투명</strong><br>
+  <sub>지구의 그림자가 달을 붉게 물들여요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/blood-moon-clear.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+</tr>
+</table>
+
+## Vol. 2
 
 <table>
 <tr>
@@ -120,6 +155,13 @@
 <summary>직접 러너 만들기</summary>
 
 각 ZIP에는 한영 이름이 담긴 `metadata.json`과 72 × 36픽셀 PNG 30장이 들어 있어요. 저장소 루트에서 원하는 러너의 명령을 실행하세요.
+
+일식·월식 4종은 Python 3.10 이상에서 NumPy와 Pillow로 만들어요.
+
+```sh
+python3 -m pip install numpy "Pillow>=10"
+python3 make_eclipse.py
+```
 
 Vol. 2의 ZIP과 미리보기, 갤러리 이미지를 만들려면 Python 환경에 Pillow를 설치하세요.
 

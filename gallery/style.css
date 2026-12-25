@@ -52,7 +52,9 @@ article{border-radius:17px;background:var(--card);border:1px solid var(--line);o
 article:hover{border-color:#526385}
 .preview{display:grid;place-items:center;width:100%;aspect-ratio:2;position:relative;overflow:hidden;isolation:isolate}
 .preview:focus-visible{outline-offset:-4px}
-.beatcat,.kickflip,.matcha,.moonjelly,.catnap,.heavyhog{--base:#222d4e;background-color:var(--base);background-image:conic-gradient(from 90deg,#ffffff07 25%,transparent 0 50%,#ffffff07 0 75%,transparent 0);background-size:32px 32px}
+.diamond-ring-clear,.blood-moon-clear,.beatcat,.kickflip,.matcha,.moonjelly,.catnap,.heavyhog{--base:#222d4e;background-color:var(--base);background-image:conic-gradient(from 90deg,#ffffff07 25%,transparent 0 50%,#ffffff07 0 75%,transparent 0);background-size:32px 32px}
+.diamond-ring-clear{--base:#272437}
+.blood-moon-clear{--base:#192842}
 .heavyhog{--base:#392744}
 .beatcat{--base:#322955}
 .kickflip{--base:#253851}
@@ -88,6 +90,9 @@ body:has(dialog[open]){overflow:hidden}
 .panel li:before{content:counter(n);font-size:14px;color:var(--mint);background:#63f5d218;border-radius:9px;width:28px;height:28px;flex:none;display:grid;place-items:center;font-weight:700}
 .panel li a{color:var(--mint);text-decoration:underline}
 .note{font-size:14px;color:var(--soft);border-top:1px solid var(--line);padding-top:16px;line-height:1.65}
+@media(min-width:1031px){
+  .grid[data-group=eclipse]{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 @media(max-width:1030px){
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
   .hero p{font-size:16px}
@@ -121,7 +126,7 @@ body:has(dialog[open]){overflow:hidden}
   .grid{grid-template-columns:1fr}
   .toolbar{padding:18px 0}
   .filters{gap:6px}
-  .filters button{font-size:13px;padding:8px 12px}
+  .filters button{font-size:13px;padding:8px 10px}
   .filters button span{margin-left:4px}
   #motion span{display:none}
   #motion{justify-content:center;min-width:36px}
@@ -132,7 +137,7 @@ body:has(dialog[open]){overflow:hidden}
   .expand{opacity:.82}
   footer.wrap{margin-top:36px}
 }
-@media(max-width:465px){
+@media(max-width:540px){
   .toolbar{gap:5px}
   .filters{gap:4px}
   .filters button{padding:9px 8px;font-size:12px}
@@ -141,7 +146,9 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:370px){
   .encounter{right:0;width:98px;height:116px}
-  .filters button{padding:8px 6px}
+  .filters button{padding:8px 5px;font-size:11px}
+  .filters button[data-group=all] span{display:none}
+  .filters{gap:3px}
   .primary{gap:6px;padding:0 11px}
 }
 @media(min-width:1700px){
