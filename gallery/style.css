@@ -52,7 +52,8 @@ article{display:flex;flex-direction:column;border-radius:17px;background:var(--c
 article:hover{border-color:#526385}
 .preview{display:grid;place-items:center;width:100%;aspect-ratio:2;position:relative;overflow:hidden;isolation:isolate}
 .preview:focus-visible{outline-offset:-4px}
-.phoenix-reborn,.clockwork-heart,.nevermore,.shattered-time,.thunder-stallion,.planet-fishing,.diamond-ring-clear,.blood-moon-clear,.beatcat,.kickflip,.matcha,.moonjelly,.catnap,.heavyhog{--base:#222d4e;background-color:var(--base);background-image:conic-gradient(from 90deg,#ffffff07 25%,transparent 0 50%,#ffffff07 0 75%,transparent 0);background-size:32px 32px}
+.ouroboros,.phoenix-reborn,.clockwork-heart,.nevermore,.shattered-time,.thunder-stallion,.planet-fishing,.diamond-ring-clear,.blood-moon-clear,.beatcat,.kickflip,.matcha,.moonjelly,.catnap,.heavyhog{--base:#222d4e;background-color:var(--base);background-image:conic-gradient(from 90deg,#ffffff07 25%,transparent 0 50%,#ffffff07 0 75%,transparent 0);background-size:32px 32px}
+.ouroboros{--base:#142f35}
 .phoenix-reborn{--base:#322039}
 .clockwork-heart{--base:#2c2034}
 .nevermore{--base:#323952}
@@ -62,7 +63,7 @@ article:hover{border-color:#526385}
 .blood-moon-clear{--base:#192842}
 .heavyhog{--base:#392744}
 .planet-fishing{--base:#323455}
-.phoenix-reborn canvas,.clockwork-heart canvas,.nevermore canvas,.shattered-time canvas,.thunder-stallion canvas,.planet-fishing canvas{width:86%}
+.ouroboros canvas,.phoenix-reborn canvas,.clockwork-heart canvas,.nevermore canvas,.shattered-time canvas,.thunder-stallion canvas,.planet-fishing canvas{width:86%}
 .beatcat{--base:#322955}
 .kickflip{--base:#253851}
 .matcha{--base:#32403e}

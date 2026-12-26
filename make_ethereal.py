@@ -1,4 +1,4 @@
-"""Build all five transparent ETHEREAL runners with Python 3.10+, NumPy and Pillow."""
+"""Build all transparent ETHEREAL runners with Python 3.10+, NumPy and Pillow."""
 from pathlib import Path
 import io
 import json
@@ -10,11 +10,13 @@ from ethereal.atelier import native
 from ethereal.clockwork import heart
 from ethereal.fire import phoenix
 from ethereal.raven import raven
+from ethereal.serpent import serpent
 from ethereal.tempest import horse
 from ethereal.timeglass import timeglass
 
 ROOT = Path(__file__).resolve().parent
 RUNNERS = [
+    ('ouroboros', '무한의 뱀', 'Ouroboros', serpent, 15),
     ('phoenix-reborn', '불사조', 'Phoenix Reborn', phoenix, 10),
     ('clockwork-heart', '기계 심장', 'Clockwork Heart', heart, 3),
     ('nevermore', '그림자 까마귀', 'Nevermore', raven, 17),

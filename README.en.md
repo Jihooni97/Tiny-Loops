@@ -11,46 +11,49 @@
 
 ## ETHEREAL
 
-Embers grow wings and a stallion turns into lightning. All five runners have transparent backgrounds that let your menu bar show through.
+All six runners have transparent backgrounds that let your menu bar show through. [View all six in the gallery ↗](https://jihooni97.github.io/Tiny-Loops/#ethereal)
 
 <table>
 <tr>
+<td align="center" valign="top" width="50%">
+  <img width="360" src="runcat-ouroboros/ouroboros-preview.png" alt="Ouroboros"><br>
+  <strong>Ouroboros</strong><br>
+  <sub>A golden seal appears as the serpent bites its tail.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/ouroboros.zip"><strong>↓ Download ZIP</strong></a>
+</td>
 <td align="center" valign="top" width="50%">
   <img width="360" src="runcat-phoenix-reborn/phoenix-reborn-preview.png" alt="Phoenix Reborn"><br>
   <strong>Phoenix Reborn</strong><br>
   <sub>Embers gather into wings of fire.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/phoenix-reborn.zip"><strong>↓ Download ZIP</strong></a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
   <img width="360" src="runcat-clockwork-heart/clockwork-heart-preview.png" alt="Clockwork Heart"><br>
   <strong>Clockwork Heart</strong><br>
   <sub>A ruby pulses as brass gears turn.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/clockwork-heart.zip"><strong>↓ Download ZIP</strong></a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
   <img width="360" src="runcat-nevermore/nevermore-preview.png" alt="Nevermore"><br>
   <strong>Nevermore</strong><br>
   <sub>Loose feathers form a red-eyed raven.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/nevermore.zip"><strong>↓ Download ZIP</strong></a>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="50%">
   <img width="360" src="runcat-shattered-time/shattered-time-preview.png" alt="Shattered Time"><br>
   <strong>Shattered Time</strong><br>
   <sub>Time rewinds and the hourglass mends.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/shattered-time.zip"><strong>↓ Download ZIP</strong></a>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="50%">
   <img width="360" src="runcat-thunder-stallion/thunder-stallion-preview.png" alt="Thunder Stallion"><br>
   <strong>Thunder Stallion</strong><br>
   <sub>A galloping stallion turns into lightning.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/thunder-stallion.zip"><strong>↓ Download ZIP</strong></a>
-</td>
-<td align="center" valign="middle" width="50%">
-  <a href="https://jihooni97.github.io/Tiny-Loops/#ethereal"><strong>View all five in the gallery ↗</strong></a>
 </td>
 </tr>
 </table>

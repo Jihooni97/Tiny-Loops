@@ -3,6 +3,7 @@ const $ = selector => document.querySelector(selector);
 const icon = name => `<svg aria-hidden="true"><use href="#${name}"/></svg>`;
 const release = 'https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/';
 const runners = [
+  ["ouroboros", "ethereal", "무한의 뱀", "Ouroboros", "뱀이 꼬리를 물면 금빛 문양이 떠올라요.", "A golden seal appears as the serpent bites its tail."],
   ["phoenix-reborn", "ethereal", "불사조", "Phoenix Reborn", "불씨가 모여 불사조의 날개로 피어나요.", "Embers gather into wings of fire."],
   ["clockwork-heart", "ethereal", "기계 심장", "Clockwork Heart", "톱니바퀴가 돌고 루비가 맥박처럼 빛나요.", "A ruby pulses as brass gears turn."],
   ["nevermore", "ethereal", "그림자 까마귀", "Nevermore", "흩어진 깃털이 붉은 눈의 까마귀로 변해요.", "Loose feathers form a red-eyed raven."],
