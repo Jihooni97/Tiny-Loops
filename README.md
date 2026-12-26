@@ -15,59 +15,55 @@
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-fallen-king/fallen-king-preview.png" alt="왕의 귀환"><br>
   <strong>왕의 귀환</strong><br>
   <sub>푸른 불꽃 속에서 해골 왕이 눈을 떠요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/fallen-king.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-other-side/other-side-preview.png" alt="차원의 문"><br>
   <strong>차원의 문</strong><br>
   <sub>사막의 문이 열리면 고리가 있는 행성이 보여요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/other-side.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
-<td align="center" width="33%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-last-voyage/last-voyage-preview.png" alt="마지막 항해"><br>
   <strong>마지막 항해</strong><br>
   <sub>파도가 배를 삼키면 심해의 괴수가 눈을 떠요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/last-voyage.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="33%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-ink-dragon/ink-dragon-preview.png" alt="묵룡 · 여의주"><br>
   <strong>묵룡 · 여의주</strong><br>
   <sub>금빛 눈을 뜬 묵룡이 여의주를 쫓아요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/ink-dragon.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="33%">
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-divine-eye/divine-eye-preview.png" alt="신의 눈 · 계시"><br>
   <strong>신의 눈 · 계시</strong><br>
   <sub>번개가 치면 금빛 눈의 동공이 좁아져요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/divine-eye.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td align="center" width="33%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-last-impact/last-impact-preview.png" alt="멸망의 순간 · 충격파"><br>
   <strong>멸망의 순간 · 충격파</strong><br>
   <sub>운석이 떨어지자 충격파가 도시를 뒤덮어요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/last-impact.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="33%">
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-abyssal-dread/abyssal-dread-preview.png" alt="심해의 공포 · 유인등"><br>
   <strong>심해의 공포 · 유인등</strong><br>
   <sub>푸른 불빛 뒤로 괴수의 이빨이 드러나요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/abyssal-dread.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="33%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-red-divide/red-divide-preview.png" alt="일섬 · 잔광"><br>
   <strong>일섬 · 잔광</strong><br>
   <sub>검을 뽑는 순간 붉은 해가 둘로 갈라져요.</sub><br><br>
@@ -82,13 +78,13 @@
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-aureole/aureole-preview.png" alt="금빛 블랙홀"><br>
   <strong>금빛 블랙홀</strong><br>
   <sub>검은 하늘에 금빛 원반이 휘어져요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/aureole.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-event-horizon/event-horizon-preview.png" alt="블랙홀"><br>
   <strong>블랙홀</strong><br>
   <sub>별빛이 소용돌이 속으로 빨려 들어가요.</sub><br><br>
@@ -96,13 +92,13 @@
 </td>
 </tr>
 <tr>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-cloud-whale/cloud-whale-preview.png" alt="하늘을 나는 고래"><br>
   <strong>하늘을 나는 고래</strong><br>
   <sub>고래가 노을빛 구름 위로 별을 뿜어요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/cloud-whale.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-planet-fishing/planet-fishing-preview.png" alt="외계인의 지구 낚시"><br>
   <strong>외계인의 지구 낚시</strong><br>
   <sub>달에 앉은 외계인이 지구를 낚아 올려요.</sub><br><br>
@@ -117,13 +113,13 @@
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-diamond-ring/diamond-ring-preview.png" alt="개기일식 · 풍경"><br>
   <strong>개기일식 · 풍경</strong><br>
   <sub>해가 가려지면 호수 위로 코로나가 빛나요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/diamond-ring.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-blood-moon/blood-moon-preview.png" alt="개기월식 · 풍경"><br>
   <strong>개기월식 · 풍경</strong><br>
   <sub>달을 따라 호수도 붉게 물들어요.</sub><br><br>
@@ -131,13 +127,13 @@
 </td>
 </tr>
 <tr>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-diamond-ring-clear/diamond-ring-clear-preview.png" alt="개기일식 · 투명"><br>
   <strong>개기일식 · 투명</strong><br>
   <sub>햇빛 한 점이 다이아몬드처럼 빛나요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/diamond-ring-clear.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-blood-moon-clear/blood-moon-clear-preview.png" alt="개기월식 · 투명"><br>
   <strong>개기월식 · 투명</strong><br>
   <sub>지구의 그림자가 달을 붉게 물들여요.</sub><br><br>
@@ -150,40 +146,42 @@
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-beatcat/beatcat-preview.png" alt="비트냥"><br>
   <strong>비트냥</strong><br>
   <sub>박자에 맞춰 고개를 까딱여요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/beatcat.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="33%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-kickflip/kickflip-preview.png" alt="킥플립 토끼"><br>
   <strong>킥플립 토끼</strong><br>
   <sub>토끼가 뛰면 보드가 한 바퀴 돌아요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/kickflip.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="33%">
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-matcha/matcha-preview.png" alt="말차에 퐁당"><br>
   <strong>말차에 퐁당</strong><br>
   <sub>말차 라테 속 물범이 빼꼼 고개를 내밀어요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/matcha.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-pinkline/pinkline-preview.png" alt="선셋 드라이브"><br>
   <strong>선셋 드라이브</strong><br>
   <sub>분홍 스포츠카가 노을 진 도시를 달려요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/pinkline.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="50%">
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-moonjelly/moonjelly-preview.png" alt="달빛 해파리"><br>
   <strong>달빛 해파리</strong><br>
   <sub>푸른빛 해파리가 물방울 사이를 헤엄쳐요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/moonjelly.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" valign="middle" width="50%">
+  <a href="https://jihooni97.github.io/Tiny-Loops/#vol2"><strong>Vol. 2 러너 5종 보기 ↗</strong></a>
 </td>
 </tr>
 </table>
@@ -194,13 +192,13 @@
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-catnap/catnap-preview.png" alt="UFO와 고양이"><br>
   <strong>UFO와 고양이</strong><br>
   <sub>치즈 고양이가 앞발을 허우적대며 떠올라요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/catnap.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-heavyhog/heavyhog-preview.png" alt="돼지가 너무 무거워"><br>
   <strong>돼지가 너무 무거워</strong><br>
   <sub>돼지는 꼼짝 않고 UFO만 쿵 떨어져요.</sub><br><br>
@@ -223,23 +221,28 @@
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-winterlight/winterlight-preview.png" alt="오로라 산장"><br>
   <strong>오로라 산장</strong><br>
   <sub>오로라 아래 산장에 불이 켜져요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/winterlight.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="33%">
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-snowglow/snowglow-preview.png" alt="눈과 별똥별"><br>
   <strong>눈과 별똥별</strong><br>
   <sub>푸른 눈밭 위로 금빛 꼬리가 흘러요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/snowglow.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="33%">
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
   <img width="360" src="runcat-snowfall/snowfall-preview.png" alt="눈과 유성의 밤"><br>
   <strong>눈과 유성의 밤</strong><br>
   <sub>까만 밤하늘에서 함박눈이 쌓여요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/snowfall.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" valign="middle" width="50%">
+  <a href="https://jihooni97.github.io/Tiny-Loops/#winter"><strong>겨울밤 러너 3종 보기 ↗</strong></a>
 </td>
 </tr>
 </table>
