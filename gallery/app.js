@@ -3,15 +3,11 @@ const $ = selector => document.querySelector(selector);
 const icon = name => `<svg aria-hidden="true"><use href="#${name}"/></svg>`;
 const release = 'https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/';
 const runners = [
-  ["ink-dragon-ii", "omens-ii", "묵룡 II · 여의주", "Ink Dragon II · The Pearl", "금빛 눈을 뜬 묵룡이 여의주를 쫓아요.", "A dragon pursues a glowing pearl."],
-  ["divine-eye-ii", "omens-ii", "신의 눈 II · 계시", "Divine Eye II · Oracle", "번개가 치면 금빛 눈의 동공이 좁아져요.", "Lightning strikes and the pupil narrows."],
-  ["last-impact-ii", "omens-ii", "멸망의 순간 II · 충격파", "Last Impact II · Shockwave", "운석이 떨어지자 충격파가 도시를 뒤덮어요.", "A shock wave sweeps across the city."],
-  ["abyssal-dread-ii", "omens-ii", "심해의 공포 II · 유인등", "Abyssal Dread II · Lure", "푸른 불빛 뒤로 괴수의 이빨이 드러나요.", "A blue light reveals a row of fangs."],
-  ["red-divide-ii", "omens-ii", "일섬 II · 잔광", "Red Divide II · Afterglow", "검을 뽑는 순간 붉은 해가 둘로 갈라져요.", "A sword stroke splits the crimson sun."],
-  ["divine-eye", "omens", "신의 눈", "Divine Eye", "먹구름 사이로 금빛 눈이 번뜩여요.", "A golden eye opens in the storm clouds."],
-  ["ink-dragon", "omens", "묵룡", "Ink Dragon", "검은 용이 산을 휘감고 솟아올라요.", "A black dragon rises over the peaks."],
-  ["last-impact", "omens", "멸망의 순간", "Last Impact", "운석이 떨어지자 도시 위로 충격파가 퍼져요.", "A meteor sends a shock wave across the city."],
-  ["abyssal-dread", "omens", "심해의 공포", "Abyssal Dread", "잠수함 뒤로 거대한 괴수가 지나가요.", "A leviathan glides behind a submarine."],
+  ["ink-dragon", "omens", "묵룡 · 여의주", "Ink Dragon · The Pearl", "금빛 눈을 뜬 묵룡이 여의주를 쫓아요.", "A dragon pursues a glowing pearl."],
+  ["divine-eye", "omens", "신의 눈 · 계시", "Divine Eye · Oracle", "번개가 치면 금빛 눈의 동공이 좁아져요.", "Lightning strikes and the pupil narrows."],
+  ["last-impact", "omens", "멸망의 순간 · 충격파", "Last Impact · Shockwave", "운석이 떨어지자 충격파가 도시를 뒤덮어요.", "A shock wave sweeps across the city."],
+  ["abyssal-dread", "omens", "심해의 공포 · 유인등", "Abyssal Dread · Lure", "푸른 불빛 뒤로 괴수의 이빨이 드러나요.", "A blue light reveals a row of fangs."],
+  ["red-divide", "omens", "일섬 · 잔광", "Red Divide · Afterglow", "검을 뽑는 순간 붉은 해가 둘로 갈라져요.", "A sword stroke splits the crimson sun."],
   ["aureole", "beyond", "금빛 블랙홀", "Golden Halo", "검은 하늘에 금빛 원반이 휘어져요.", "A golden disk bends around a black hole."],
   ["event-horizon", "beyond", "블랙홀", "Event Horizon", "별빛이 소용돌이 속으로 빨려 들어가요.", "Starlight spirals into the dark."],
   ["cloud-whale", "beyond", "하늘을 나는 고래", "Cloud Whale", "고래가 노을빛 구름 위로 별을 뿜어요.", "A whale spouts stars above the clouds."],
@@ -33,14 +29,14 @@ const runners = [
 ].map(([id, group, ko, en, krText, enText]) => {
   const image = new Image();
   image.onload = () => draw();
-  image.src = 'gallery/' + id + '.png';
+  image.src = 'gallery/' + id + '.png' + (group === 'omens' ? '?v=remaster' : '');
   return {id, group, ko, en, krText, enText, image};
 });
 const words = {
   ko: {
     collection:'RunCat Neo용 비공식 러너 모음',
     tagline:'당신의 메뉴 막대에 작은 즐거움을.',
-    guide:'설치 방법', all:'전체', 'omens-ii':'전조 II', omens:'전조', beyond:'공상과학', eclipse:'일식·월식', vol2:'Vol. 2', extra:'기타', winter:'겨울밤', ufo:'UFO', groups:'러너 종류',
+    guide:'설치 방법', all:'전체', omens:'전조', beyond:'공상과학', eclipse:'일식·월식', vol2:'Vol. 2', extra:'기타', winter:'겨울밤', ufo:'UFO', groups:'러너 종류',
     pause:'모두 일시정지', play:'모두 재생', stop:'일시정지', start:'재생', close:'닫기',
     preview:'미리보기', download:'ZIP 다운로드', actual:'메뉴 막대 크기', size:'72 × 36 px · 30 프레임',
     feedback:'러너 제안 및 오류 제보 ↗', unofficial:'RunCat Neo 개발팀과 제휴하지 않은 독립 프로젝트입니다.',
@@ -54,7 +50,7 @@ const words = {
   en: {
     collection:'Unofficial runners for RunCat Neo',
     tagline:'Little animations. Big personality.',
-    guide:'How to install', all:'All', 'omens-ii':'Omens II', omens:'Omens', beyond:'Beyond', eclipse:'Eclipse', vol2:'Vol. 2', extra:'More', winter:'Winter nights', ufo:'UFO', groups:'Runner categories',
+    guide:'How to install', all:'All', omens:'Omens', beyond:'Beyond', eclipse:'Eclipse', vol2:'Vol. 2', extra:'More', winter:'Winter nights', ufo:'UFO', groups:'Runner categories',
     pause:'Pause all', play:'Play all', stop:'Pause', start:'Play', close:'Close',
     preview:'Preview', download:'Download ZIP', actual:'Menu bar size', size:'72 × 36 px · 30 frames',
     feedback:'Ideas and feedback ↗', unofficial:'Independent project. No affiliation with the RunCat Neo team.',
@@ -72,7 +68,11 @@ const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 let locale = navigator.language.startsWith('ko') ? 'ko' : 'en';
 try { locale = localStorage.getItem('gallery-language') === 'en' ? 'en' :
                localStorage.getItem('gallery-language') === 'ko' ? 'ko' : locale; } catch {}
-const selectedGroup = () => runners.some(r=>'#'+r.group===location.hash) ? location.hash.slice(1) : 'all';
+function selectedGroup() {
+  if (location.hash === '#omens-ii') history.replaceState(null, '', '#omens');
+  const key = location.hash.slice(1);
+  return runners.some(r => r.group === key) ? key : 'all';
+}
 let group=selectedGroup(), playing=!reduced.matches, frame=0, current=null, previewFrame=0, previewPlaying=false;
 const tr = key => words[locale][key];
 const caption = r => locale==='ko' ? r.krText : r.enText;
@@ -100,7 +100,7 @@ function gallery(){
   $('#current-lang').textContent=lang.selectedOptions[0].text;
   document.querySelectorAll('[data-t]').forEach(el=>el.textContent=tr(el.dataset.t));
   $('.filters').setAttribute('aria-label',tr('groups'));
-  $('.filters').innerHTML=['all','omens-ii','omens','beyond','eclipse','vol2','ufo','winter','extra'].map(g=>{
+  $('.filters').innerHTML=['all','omens','beyond','eclipse','vol2','ufo','winter','extra'].map(g=>{
     const count=runners.filter(r=>g==='all'||r.group===g).length;
     if (!count) return '';
     return `<button data-group="${g}" aria-pressed="${g===group}">${tr(g)}<span>${count}</span></button>`;

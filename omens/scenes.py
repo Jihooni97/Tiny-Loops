@@ -76,7 +76,7 @@ def sky(top,bottom):
 def native(f):
     return f.resize((72,36),Image.Resampling.LANCZOS).filter(ImageFilter.UnsharpMask(.76,54,3)).convert('RGBA')
 
-# Divine Eye II / Oracle
+# Divine Eye / Oracle
 def oracle(t,eased):
     p=t/N; a=tau*p
     aperture=track(t,eased,(0,0),(2,.04),(7,1.065),(10,1,'ease_out'),(20,1),(23,.84),(29,0),(30,0))
@@ -146,7 +146,7 @@ def oracle(t,eased):
         line(d,[(36-w,y0),(36+w,y0)],'#f6af56',.24)
     return glow(out,1.13,.52,149)
 
-# Last Impact II / The shock front
+# Last Impact / The shock front
 def towers(im,near,heat):
     d=ImageDraw.Draw(im)
     g=rng(72+near)
@@ -275,7 +275,7 @@ def shock(t,eased):
     raw[Y>=27.4]=refl[Y>=27.4]
     return glow(img(raw+grain[...,None]*1.45),1.38,.68,144)
 
-# Abyssal Dread II / Angler
+# Abyssal Dread / Angler
 def angler(t,eased):
     p=t/30;a=p*tau
     offset=85-4.1*t+track(t,eased,(0,0),(8,-24,'ease_out'),(17,-24),(30,-82,'ease_in'))
@@ -401,7 +401,7 @@ def angler(t,eased):
     oval(d,sx-6.7,sy,.65,.52,'#ff3912')
     return glow(im,.91,.75,136)
 
-# Red Divide II / Afterimage. Reuse the original silhouette and rig the draw and recovery.
+# Red Divide / Afterimage. Reuse the original silhouette and rig the draw and recovery.
 BLACK='#07060b'; CLOTH='#23161f'; RED='#f92818'
 def polygon(d,seq,color=BLACK):poly(d,seq,color)
 def dot(d,x,y,r,c):oval(d,x,y,r,r,c)

@@ -1,4 +1,4 @@
-"""Interpolation primitives for the OMENS II renderers, independent of editor plugins."""
+"""Interpolation primitives for the OMENS renderers, independent of editor plugins."""
 import numpy as np
 
 

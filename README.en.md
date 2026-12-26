@@ -9,81 +9,46 @@
   <a href="https://jihooni97.github.io/Tiny-Loops/"><b>Open gallery ↗</b></a> &nbsp;·&nbsp; <a href="README.md">한국어</a> · <b>English</b> &nbsp;·&nbsp; <a href="#installation">Installation</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">All downloads</a>
 </p>
 
-## OMENS II
-
-Five remakes, from Ink Dragon to Red Divide. Each has a distinct name so you can keep the original installed. [View all five in the gallery ↗](https://jihooni97.github.io/Tiny-Loops/#omens-ii)
-
-<table>
-<tr>
-<td align="center" width="50%">
-  <img width="360" src="runcat-ink-dragon-ii/ink-dragon-ii-preview.png" alt="Ink Dragon II · The Pearl"><br>
-  <strong>Ink Dragon II · The Pearl</strong><br>
-  <sub>A dragon pursues a glowing pearl.</sub><br><br>
-  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/ink-dragon-ii.zip"><strong>↓ Download ZIP</strong></a>
-</td>
-<td align="center" width="50%">
-  <img width="360" src="runcat-divine-eye-ii/divine-eye-ii-preview.png" alt="Divine Eye II · Oracle"><br>
-  <strong>Divine Eye II · Oracle</strong><br>
-  <sub>Lightning strikes and the pupil narrows.</sub><br><br>
-  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/divine-eye-ii.zip"><strong>↓ Download ZIP</strong></a>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td align="center" width="33%">
-  <img width="360" src="runcat-last-impact-ii/last-impact-ii-preview.png" alt="Last Impact II · Shockwave"><br>
-  <strong>Last Impact II · Shockwave</strong><br>
-  <sub>A shock wave sweeps across the city.</sub><br><br>
-  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/last-impact-ii.zip"><strong>↓ Download ZIP</strong></a>
-</td>
-<td align="center" width="33%">
-  <img width="360" src="runcat-abyssal-dread-ii/abyssal-dread-ii-preview.png" alt="Abyssal Dread II · Lure"><br>
-  <strong>Abyssal Dread II · Lure</strong><br>
-  <sub>A blue light reveals a row of fangs.</sub><br><br>
-  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/abyssal-dread-ii.zip"><strong>↓ Download ZIP</strong></a>
-</td>
-<td align="center" width="33%">
-  <img width="360" src="runcat-red-divide-ii/red-divide-ii-preview.png" alt="Red Divide II · Afterglow"><br>
-  <strong>Red Divide II · Afterglow</strong><br>
-  <sub>A sword stroke splits the crimson sun.</sub><br><br>
-  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/red-divide-ii.zip"><strong>↓ Download ZIP</strong></a>
-</td>
-</tr>
-</table>
-
 ## OMENS
 
-From a golden eye in the clouds to a shadow in the deep, preview four scenes at menu bar size. [View all four in the gallery ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
+A dragon pursues a pearl. A swordsman splits the sun. See all five scenes at menu bar size. [View all five in the gallery ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
 
 <table>
 <tr>
 <td align="center" width="50%">
-  <img width="360" src="runcat-divine-eye/divine-eye-preview.png" alt="Divine Eye"><br>
-  <strong>Divine Eye</strong><br>
-  <sub>A golden eye opens in the storm clouds.</sub><br><br>
-  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/divine-eye.zip"><strong>↓ Download ZIP</strong></a>
-</td>
-<td align="center" width="50%">
-  <img width="360" src="runcat-ink-dragon/ink-dragon-preview.png" alt="Ink Dragon"><br>
-  <strong>Ink Dragon</strong><br>
-  <sub>A black dragon rises over the peaks.</sub><br><br>
+  <img width="360" src="runcat-ink-dragon/ink-dragon-preview.png" alt="Ink Dragon · The Pearl"><br>
+  <strong>Ink Dragon · The Pearl</strong><br>
+  <sub>A dragon pursues a glowing pearl.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/ink-dragon.zip"><strong>↓ Download ZIP</strong></a>
 </td>
-</tr>
-<tr>
 <td align="center" width="50%">
-  <img width="360" src="runcat-last-impact/last-impact-preview.png" alt="Last Impact"><br>
-  <strong>Last Impact</strong><br>
-  <sub>A meteor sends a shock wave across the city.</sub><br><br>
+  <img width="360" src="runcat-divine-eye/divine-eye-preview.png" alt="Divine Eye · Oracle"><br>
+  <strong>Divine Eye · Oracle</strong><br>
+  <sub>Lightning strikes and the pupil narrows.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/divine-eye.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" width="33%">
+  <img width="360" src="runcat-last-impact/last-impact-preview.png" alt="Last Impact · Shockwave"><br>
+  <strong>Last Impact · Shockwave</strong><br>
+  <sub>A shock wave sweeps across the city.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/last-impact.zip"><strong>↓ Download ZIP</strong></a>
 </td>
-<td align="center" width="50%">
-  <img width="360" src="runcat-abyssal-dread/abyssal-dread-preview.png" alt="Abyssal Dread"><br>
-  <strong>Abyssal Dread</strong><br>
-  <sub>A leviathan glides behind a submarine.</sub><br><br>
+<td align="center" width="33%">
+  <img width="360" src="runcat-abyssal-dread/abyssal-dread-preview.png" alt="Abyssal Dread · Lure"><br>
+  <strong>Abyssal Dread · Lure</strong><br>
+  <sub>A blue light reveals a row of fangs.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/abyssal-dread.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" width="33%">
+  <img width="360" src="runcat-red-divide/red-divide-preview.png" alt="Red Divide · Afterglow"><br>
+  <strong>Red Divide · Afterglow</strong><br>
+  <sub>A sword stroke splits the crimson sun.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/red-divide.zip"><strong>↓ Download ZIP</strong></a>
 </td>
 </tr>
 </table>
@@ -270,11 +235,10 @@ Both runners have transparent backgrounds. See them on light and dark menu bars 
 
 Each ZIP contains bilingual names in `metadata.json` and 30 PNG frames at 72 × 36 pixels. Run the commands from the repository root.
 
-To rebuild the OMENS II, OMENS, Beyond Reality and Eclipse runners, use Python 3.10+ with NumPy and Pillow.
+To rebuild the OMENS, Beyond Reality and Eclipse runners, use Python 3.10+ with NumPy and Pillow.
 
 ```sh
 python3 -m pip install numpy "Pillow>=10"
-python3 make_omens_ii.py
 python3 make_omens.py
 python3 make_beyond.py
 python3 make_eclipse.py
