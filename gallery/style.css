@@ -93,14 +93,14 @@ body:has(dialog[open]){overflow:hidden}
 .panel li a{color:var(--mint);text-decoration:underline}
 .note{font-size:14px;color:var(--soft);border-top:1px solid var(--line);padding-top:16px;line-height:1.65}
 @media(min-width:1031px){
-  .grid[data-group=eclipse],.grid[data-group=beyond]{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid[data-group=eclipse],.grid[data-group=beyond],.grid[data-group=omens]{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:1030px){
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
   .hero p{font-size:16px}
   .encounter{right:10%}
 }
-@media(max-width:900px){
+@media(max-width:1000px){
   .filters{gap:6px}
   .filters button{font-size:13px;padding:8px 10px}
   .filters button span{margin-left:4px}
@@ -115,7 +115,7 @@ body:has(dialog[open]){overflow:hidden}
   .encounter{width:126px;right:9%}
   .actions{gap:15px}
 }
-@media(max-width:720px){
+@media(max-width:800px){
   #motion span{display:none}
   #motion{justify-content:center;min-width:36px}
 }
@@ -143,22 +143,24 @@ body:has(dialog[open]){overflow:hidden}
   .expand{opacity:.82}
   footer.wrap{margin-top:36px}
 }
-@media(max-width:600px){
+@media(max-width:700px){
   .toolbar{gap:5px}
   .filters{gap:4px}
   .filters button{padding:9px 8px;font-size:12px}
   .filters button:not([data-group=all]) span{display:none}
   #motion{min-width:30px}
 }
-@media(max-width:470px){
-  .filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));flex:1;gap:5px}
-  .filters button{padding-inline:4px}
+@media(max-width:550px){
+  .toolbar{display:grid;grid-template-columns:1fr 1fr 1.28fr 1.1fr;align-items:stretch}
+  .filters{display:contents}
+  .filters button{padding-inline:3px}
+  #motion{border:1px solid var(--line);border-radius:99px;background:#12192f}
 }
 @media(max-width:370px){
   .encounter{right:0;width:98px;height:116px}
-  .filters button{padding:8px 5px;font-size:11px}
+  .filters button{padding:8px 2px;font-size:11px}
   .filters button[data-group=all] span{display:none}
-  .filters{gap:3px}
+  .toolbar{gap:3px}
   .primary{gap:6px;padding:0 11px}
 }
 @media(min-width:1700px){

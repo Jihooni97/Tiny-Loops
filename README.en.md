@@ -9,6 +9,41 @@
   <a href="https://jihooni97.github.io/Tiny-Loops/"><b>Open gallery ↗</b></a> &nbsp;·&nbsp; <a href="README.md">한국어</a> · <b>English</b> &nbsp;·&nbsp; <a href="#installation">Installation</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">All downloads</a>
 </p>
 
+## OMENS
+
+From a golden eye in the clouds to a shadow in the deep, preview four scenes at menu bar size. [View all four in the gallery ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-divine-eye/divine-eye-preview.png" alt="Divine Eye"><br>
+  <strong>Divine Eye</strong><br>
+  <sub>A golden eye opens in the storm clouds.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/divine-eye.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-ink-dragon/ink-dragon-preview.png" alt="Ink Dragon"><br>
+  <strong>Ink Dragon</strong><br>
+  <sub>A black dragon rises over the peaks.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/ink-dragon.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-last-impact/last-impact-preview.png" alt="Last Impact"><br>
+  <strong>Last Impact</strong><br>
+  <sub>A meteor sends a shock wave across the city.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/last-impact.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-abyssal-dread/abyssal-dread-preview.png" alt="Abyssal Dread"><br>
+  <strong>Abyssal Dread</strong><br>
+  <sub>A leviathan glides behind a submarine.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/abyssal-dread.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+</tr>
+</table>
+
 ## Beyond Reality
 
 Compare the golden glow against a black sky with the swirling violet nebula. Planet Fishing has a transparent background. [View all four in the gallery ↗](https://jihooni97.github.io/Tiny-Loops/#beyond)
@@ -191,10 +226,11 @@ Both runners have transparent backgrounds. See them on light and dark menu bars 
 
 Each ZIP contains bilingual names in `metadata.json` and 30 PNG frames at 72 × 36 pixels. Run the commands from the repository root.
 
-To rebuild the Beyond Reality and Eclipse runners, use Python 3.10+ with NumPy and Pillow.
+To rebuild the OMENS, Beyond Reality and Eclipse runners, use Python 3.10+ with NumPy and Pillow.
 
 ```sh
 python3 -m pip install numpy "Pillow>=10"
+python3 make_omens.py
 python3 make_beyond.py
 python3 make_eclipse.py
 ```

@@ -9,6 +9,41 @@
   <a href="https://jihooni97.github.io/Tiny-Loops/"><b>갤러리 열기 ↗</b></a> &nbsp;·&nbsp; <b>한국어</b> · <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="#설치-방법">설치 방법</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">전체 다운로드 목록</a>
 </p>
 
+## OMENS · 전조
+
+먹구름 속 금빛 눈부터 잠수함 뒤의 거대한 그림자까지, 네 장면을 메뉴 막대 크기로 만나보세요. [갤러리에서 4종 보기 ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-divine-eye/divine-eye-preview.png" alt="신의 눈"><br>
+  <strong>신의 눈</strong><br>
+  <sub>먹구름 사이로 금빛 눈이 번뜩여요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/divine-eye.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-ink-dragon/ink-dragon-preview.png" alt="묵룡"><br>
+  <strong>묵룡</strong><br>
+  <sub>검은 용이 산을 휘감고 솟아올라요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/ink-dragon.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-last-impact/last-impact-preview.png" alt="멸망의 순간"><br>
+  <strong>멸망의 순간</strong><br>
+  <sub>운석이 떨어지자 도시 위로 충격파가 퍼져요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/last-impact.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-abyssal-dread/abyssal-dread-preview.png" alt="심해의 공포"><br>
+  <strong>심해의 공포</strong><br>
+  <sub>잠수함 뒤로 거대한 괴수가 지나가요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/abyssal-dread.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+</tr>
+</table>
+
 ## Beyond Reality · 공상과학
 
 검은 하늘과 보랏빛 성운, 두 배경에서 블랙홀을 비교해 보세요. 외계인의 지구 낚시는 배경이 투명해요. [갤러리에서 4종 보기 ↗](https://jihooni97.github.io/Tiny-Loops/#beyond)
@@ -191,10 +226,11 @@
 
 각 ZIP에는 한영 이름이 담긴 `metadata.json`과 72 × 36픽셀 PNG 30장이 들어 있어요. 저장소 루트에서 원하는 러너의 명령을 실행하세요.
 
-Beyond Reality와 일식·월식 러너는 Python 3.10 이상에서 NumPy와 Pillow로 만들어요.
+OMENS, Beyond Reality, 일식·월식 러너는 Python 3.10 이상에서 NumPy와 Pillow로 만들어요.
 
 ```sh
 python3 -m pip install numpy "Pillow>=10"
+python3 make_omens.py
 python3 make_beyond.py
 python3 make_eclipse.py
 ```
