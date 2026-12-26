@@ -11,7 +11,24 @@
 
 ## OMENS
 
-A wave swallows a ship. A swordsman splits the sun. [Preview all six scenes at menu bar size ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
+A king rises from blue flames. A desert doorway reveals another world. [Preview all eight scenes ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-fallen-king/fallen-king-preview.png" alt="Fallen King"><br>
+  <strong>Fallen King</strong><br>
+  <sub>Blue flames rise as the skeletal king awakens.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/fallen-king.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-other-side/other-side-preview.png" alt="Other Side"><br>
+  <strong>Other Side</strong><br>
+  <sub>A door in the desert opens onto a ringed planet.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/other-side.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>

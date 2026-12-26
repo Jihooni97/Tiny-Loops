@@ -11,7 +11,24 @@
 
 ## OMENS · 전조
 
-거대한 파도에 삼켜진 범선부터 붉은 해를 가르는 검객까지, 여섯 장면을 메뉴 막대 크기로 만나보세요. [갤러리에서 6종 보기 ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
+푸른 불꽃 속에서 깨어나는 해골 왕과 사막 너머의 우주를 만나보세요. [갤러리에서 전조 8종 보기 ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <img width="360" src="runcat-fallen-king/fallen-king-preview.png" alt="왕의 귀환"><br>
+  <strong>왕의 귀환</strong><br>
+  <sub>푸른 불꽃 속에서 해골 왕이 눈을 떠요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/fallen-king.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="50%">
+  <img width="360" src="runcat-other-side/other-side-preview.png" alt="차원의 문"><br>
+  <strong>차원의 문</strong><br>
+  <sub>사막의 문이 열리면 고리가 있는 행성이 보여요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/other-side.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>

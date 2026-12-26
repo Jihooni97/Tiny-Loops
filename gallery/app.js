@@ -3,6 +3,8 @@ const $ = selector => document.querySelector(selector);
 const icon = name => `<svg aria-hidden="true"><use href="#${name}"/></svg>`;
 const release = 'https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/';
 const runners = [
+  ["fallen-king", "omens", "왕의 귀환", "Fallen King", "푸른 불꽃 속에서 해골 왕이 눈을 떠요.", "Blue flames rise as the skeletal king awakens."],
+  ["other-side", "omens", "차원의 문", "Other Side", "사막의 문이 열리면 고리가 있는 행성이 보여요.", "A door in the desert opens onto a ringed planet."],
   ["last-voyage", "omens", "마지막 항해", "The Last Voyage", "파도가 배를 삼키면 심해의 괴수가 눈을 떠요.", "A wave swallows the ship. An eye opens below."],
   ["ink-dragon", "omens", "묵룡 · 여의주", "Ink Dragon · The Pearl", "금빛 눈을 뜬 묵룡이 여의주를 쫓아요.", "A dragon pursues a glowing pearl."],
   ["divine-eye", "omens", "신의 눈 · 계시", "Divine Eye · Oracle", "번개가 치면 금빛 눈의 동공이 좁아져요.", "Lightning strikes and the pupil narrows."],

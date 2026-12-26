@@ -93,6 +93,12 @@ body:has(dialog[open]){overflow:hidden}
 .panel li a{color:var(--mint);text-decoration:underline}
 .note{font-size:14px;color:var(--soft);border-top:1px solid var(--line);padding-top:16px;line-height:1.65}
 @media(min-width:1031px){
+  /* Lead with a pair when the rest of the cards fit in rows of three. */
+  .grid:is([data-group=all],[data-group=omens]):has(> article:last-child:nth-child(3n+2)){
+    grid-template-columns:repeat(6,minmax(0,1fr))
+  }
+  .grid:is([data-group=all],[data-group=omens]):has(> article:last-child:nth-child(3n+2)) > article{grid-column:span 2}
+  .grid:is([data-group=all],[data-group=omens]):has(> article:last-child:nth-child(3n+2)) > article:nth-child(-n+2){grid-column:span 3}
   .grid[data-group=eclipse],.grid[data-group=beyond]{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:1030px){
