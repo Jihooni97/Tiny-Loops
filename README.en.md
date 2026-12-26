@@ -11,17 +11,23 @@
 
 ## OMENS
 
-A dragon pursues a pearl. A swordsman splits the sun. See all five scenes at menu bar size. [View all five in the gallery ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
+A wave swallows a ship. A swordsman splits the sun. [Preview all six scenes at menu bar size ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" width="33%">
+  <img width="360" src="runcat-last-voyage/last-voyage-preview.png" alt="The Last Voyage"><br>
+  <strong>The Last Voyage</strong><br>
+  <sub>A wave swallows the ship. An eye opens below.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/last-voyage.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" width="33%">
   <img width="360" src="runcat-ink-dragon/ink-dragon-preview.png" alt="Ink Dragon · The Pearl"><br>
   <strong>Ink Dragon · The Pearl</strong><br>
   <sub>A dragon pursues a glowing pearl.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/ink-dragon.zip"><strong>↓ Download ZIP</strong></a>
 </td>
-<td align="center" width="50%">
+<td align="center" width="33%">
   <img width="360" src="runcat-divine-eye/divine-eye-preview.png" alt="Divine Eye · Oracle"><br>
   <strong>Divine Eye · Oracle</strong><br>
   <sub>Lightning strikes and the pupil narrows.</sub><br><br>

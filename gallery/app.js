@@ -3,6 +3,7 @@ const $ = selector => document.querySelector(selector);
 const icon = name => `<svg aria-hidden="true"><use href="#${name}"/></svg>`;
 const release = 'https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/';
 const runners = [
+  ["last-voyage", "omens", "마지막 항해", "The Last Voyage", "파도가 배를 삼키면 심해의 괴수가 눈을 떠요.", "A wave swallows the ship. An eye opens below."],
   ["ink-dragon", "omens", "묵룡 · 여의주", "Ink Dragon · The Pearl", "금빛 눈을 뜬 묵룡이 여의주를 쫓아요.", "A dragon pursues a glowing pearl."],
   ["divine-eye", "omens", "신의 눈 · 계시", "Divine Eye · Oracle", "번개가 치면 금빛 눈의 동공이 좁아져요.", "Lightning strikes and the pupil narrows."],
   ["last-impact", "omens", "멸망의 순간 · 충격파", "Last Impact · Shockwave", "운석이 떨어지자 충격파가 도시를 뒤덮어요.", "A shock wave sweeps across the city."],

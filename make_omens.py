@@ -1,4 +1,4 @@
-"""Build all five OMENS runners with Python 3.10+, NumPy and Pillow."""
+"""Build all OMENS runners with Python 3.10+, NumPy and Pillow."""
 from pathlib import Path
 import io
 import json
@@ -6,10 +6,11 @@ import zipfile
 
 from PIL import Image
 
-from omens import dragon, scenes
+from omens import dragon, scenes, voyage
 
 ROOT = Path(__file__).resolve().parent
 RUNNERS = [
+    ('last-voyage', '마지막 항해', 'The Last Voyage', lambda t, _: voyage.render(t), scenes.native, 12),
     ('ink-dragon', '묵룡 · 여의주', 'Ink Dragon · The Pearl', dragon.render, dragon.native, 13),
     ('divine-eye', '신의 눈 · 계시', 'Divine Eye · Oracle', scenes.oracle, scenes.native, 9),
     ('last-impact', '멸망의 순간 · 충격파', 'Last Impact · Shockwave', scenes.shock, scenes.native, 12),

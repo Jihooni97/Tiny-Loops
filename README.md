@@ -11,17 +11,23 @@
 
 ## OMENS · 전조
 
-여의주를 쫓는 묵룡부터 붉은 해를 가르는 검객까지, 다섯 장면을 메뉴 막대 크기로 만나보세요. [갤러리에서 5종 보기 ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
+거대한 파도에 삼켜진 범선부터 붉은 해를 가르는 검객까지, 여섯 장면을 메뉴 막대 크기로 만나보세요. [갤러리에서 6종 보기 ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" width="33%">
+  <img width="360" src="runcat-last-voyage/last-voyage-preview.png" alt="마지막 항해"><br>
+  <strong>마지막 항해</strong><br>
+  <sub>파도가 배를 삼키면 심해의 괴수가 눈을 떠요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/last-voyage.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" width="33%">
   <img width="360" src="runcat-ink-dragon/ink-dragon-preview.png" alt="묵룡 · 여의주"><br>
   <strong>묵룡 · 여의주</strong><br>
   <sub>금빛 눈을 뜬 묵룡이 여의주를 쫓아요.</sub><br><br>
   <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/ink-dragon.zip"><strong>↓ ZIP 다운로드</strong></a>
 </td>
-<td align="center" width="50%">
+<td align="center" width="33%">
   <img width="360" src="runcat-divine-eye/divine-eye-preview.png" alt="신의 눈 · 계시"><br>
   <strong>신의 눈 · 계시</strong><br>
   <sub>번개가 치면 금빛 눈의 동공이 좁아져요.</sub><br><br>
