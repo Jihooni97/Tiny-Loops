@@ -40,8 +40,8 @@ h1 img{width:min(100%,512px);display:block;filter:drop-shadow(0 5px 0 #080f26)}
 .stopped .encounter img{animation-play-state:paused}
 .toolbar{padding:28px 0 22px;gap:10px}
 .filters{gap:8px;flex-wrap:wrap;align-items:stretch}
-.filters button{white-space:nowrap}
-.filters button,.playback{color:#bfcae0;font-size:14px;font-weight:600;padding:9px 18px;border-radius:99px;border:1px solid var(--line);background:#12192f}
+.filters button,#motion{white-space:nowrap}
+.filters button,.playback{color:#bfcae0;font-size:14px;font-weight:600;padding:9px 12px;border-radius:99px;border:1px solid var(--line);background:#12192f}
 .filters button:hover,.playback:hover{border-color:#6d7c9d}
 .filters button[aria-pressed=true]{background:var(--mint);color:#0a2024;border-color:var(--mint)}
 .filters button span{opacity:.78;margin-left:7px;font-size:12px;font-variant-numeric:tabular-nums}
@@ -52,12 +52,17 @@ article{display:flex;flex-direction:column;border-radius:17px;background:var(--c
 article:hover{border-color:#526385}
 .preview{display:grid;place-items:center;width:100%;aspect-ratio:2;position:relative;overflow:hidden;isolation:isolate}
 .preview:focus-visible{outline-offset:-4px}
-.planet-fishing,.diamond-ring-clear,.blood-moon-clear,.beatcat,.kickflip,.matcha,.moonjelly,.catnap,.heavyhog{--base:#222d4e;background-color:var(--base);background-image:conic-gradient(from 90deg,#ffffff07 25%,transparent 0 50%,#ffffff07 0 75%,transparent 0);background-size:32px 32px}
+.phoenix-reborn,.clockwork-heart,.nevermore,.shattered-time,.thunder-stallion,.planet-fishing,.diamond-ring-clear,.blood-moon-clear,.beatcat,.kickflip,.matcha,.moonjelly,.catnap,.heavyhog{--base:#222d4e;background-color:var(--base);background-image:conic-gradient(from 90deg,#ffffff07 25%,transparent 0 50%,#ffffff07 0 75%,transparent 0);background-size:32px 32px}
+.phoenix-reborn{--base:#322039}
+.clockwork-heart{--base:#2c2034}
+.nevermore{--base:#323952}
+.shattered-time{--base:#172942}
+.thunder-stallion{--base:#182449}
 .diamond-ring-clear{--base:#272437}
 .blood-moon-clear{--base:#192842}
 .heavyhog{--base:#392744}
 .planet-fishing{--base:#323455}
-.planet-fishing canvas{width:86%}
+.phoenix-reborn canvas,.clockwork-heart canvas,.nevermore canvas,.shattered-time canvas,.thunder-stallion canvas,.planet-fishing canvas{width:86%}
 .beatcat{--base:#322955}
 .kickflip{--base:#253851}
 .matcha{--base:#32403e}
@@ -144,10 +149,11 @@ body:has(dialog[open]){overflow:hidden}
   .panel{padding:24px 18px}
   .expand{opacity:.82}
   footer.wrap{margin-top:36px}
-  .toolbar{display:grid;grid-template-columns:1fr 1fr 1.28fr 1.1fr;align-items:stretch}
+  .toolbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
   .filters{display:contents}
   .filters button{padding-inline:3px}
-  #motion{border:1px solid var(--line);border-radius:99px;background:#12192f;min-width:34px}
+  #motion{border:1px solid var(--line);border-radius:99px;background:#12192f;min-width:34px;font-size:12px;gap:4px}
+  #motion span{display:inline}
 }
 @media(max-width:370px){
   .encounter{right:0;width:98px;height:116px}

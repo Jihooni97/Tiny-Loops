@@ -3,6 +3,11 @@ const $ = selector => document.querySelector(selector);
 const icon = name => `<svg aria-hidden="true"><use href="#${name}"/></svg>`;
 const release = 'https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/';
 const runners = [
+  ["phoenix-reborn", "ethereal", "불사조", "Phoenix Reborn", "불씨가 모여 불사조의 날개로 피어나요.", "Embers gather into wings of fire."],
+  ["clockwork-heart", "ethereal", "기계 심장", "Clockwork Heart", "톱니바퀴가 돌고 루비가 맥박처럼 빛나요.", "A ruby pulses as brass gears turn."],
+  ["nevermore", "ethereal", "그림자 까마귀", "Nevermore", "흩어진 깃털이 붉은 눈의 까마귀로 변해요.", "Loose feathers form a red-eyed raven."],
+  ["shattered-time", "ethereal", "시간의 파편", "Shattered Time", "모래가 거꾸로 흐르며 깨진 모래시계가 되살아나요.", "Time rewinds and the hourglass mends."],
+  ["thunder-stallion", "ethereal", "뇌신의 군마", "Thunder Stallion", "푸른 군마가 질주하다 번개로 변해요.", "A galloping stallion turns into lightning."],
   ["fallen-king", "omens", "왕의 귀환", "Fallen King", "푸른 불꽃 속에서 해골 왕이 눈을 떠요.", "Blue flames rise as the skeletal king awakens."],
   ["other-side", "omens", "차원의 문", "Other Side", "사막의 문이 열리면 고리가 있는 행성이 보여요.", "A door in the desert opens onto a ringed planet."],
   ["last-voyage", "omens", "마지막 항해", "The Last Voyage", "파도가 배를 삼키면 심해의 괴수가 눈을 떠요.", "A wave swallows the ship. An eye opens below."],
@@ -39,7 +44,7 @@ const words = {
   ko: {
     collection:'RunCat Neo용 비공식 러너 모음',
     tagline:'당신의 메뉴 막대에 작은 즐거움을.',
-    guide:'설치 방법', all:'전체', omens:'전조', beyond:'공상과학', eclipse:'일식·월식', vol2:'Vol. 2', extra:'기타', winter:'겨울밤', ufo:'UFO', groups:'러너 종류',
+    guide:'설치 방법', all:'전체', ethereal:'환영', omens:'전조', beyond:'공상과학', eclipse:'일식·월식', vol2:'Vol. 2', extra:'기타', winter:'겨울밤', ufo:'UFO', groups:'러너 종류',
     pause:'모두 일시정지', play:'모두 재생', stop:'일시정지', start:'재생', close:'닫기',
     preview:'미리보기', download:'ZIP 다운로드', actual:'메뉴 막대 크기', size:'72 × 36 px · 30 프레임',
     feedback:'러너 제안 및 오류 제보 ↗', unofficial:'RunCat Neo 개발팀과 제휴하지 않은 독립 프로젝트입니다.',
@@ -53,7 +58,7 @@ const words = {
   en: {
     collection:'Unofficial runners for RunCat Neo',
     tagline:'Little animations. Big personality.',
-    guide:'How to install', all:'All', omens:'Omens', beyond:'Beyond', eclipse:'Eclipse', vol2:'Vol. 2', extra:'More', winter:'Winter nights', ufo:'UFO', groups:'Runner categories',
+    guide:'How to install', all:'All', ethereal:'Ethereal', omens:'Omens', beyond:'Beyond', eclipse:'Eclipse', vol2:'Vol. 2', extra:'More', winter:'Winter nights', ufo:'UFO', groups:'Runner categories',
     pause:'Pause all', play:'Play all', stop:'Pause', start:'Play', close:'Close',
     preview:'Preview', download:'Download ZIP', actual:'Menu bar size', size:'72 × 36 px · 30 frames',
     feedback:'Ideas and feedback ↗', unofficial:'Independent project. No affiliation with the RunCat Neo team.',
@@ -103,7 +108,7 @@ function gallery(){
   $('#current-lang').textContent=lang.selectedOptions[0].text;
   document.querySelectorAll('[data-t]').forEach(el=>el.textContent=tr(el.dataset.t));
   $('.filters').setAttribute('aria-label',tr('groups'));
-  $('.filters').innerHTML=['all','omens','beyond','eclipse','vol2','ufo','winter','extra'].map(g=>{
+  $('.filters').innerHTML=['all','ethereal','omens','beyond','eclipse','vol2','ufo','winter','extra'].map(g=>{
     const count=runners.filter(r=>g==='all'||r.group===g).length;
     if (!count) return '';
     return `<button data-group="${g}" aria-pressed="${g===group}">${tr(g)}<span>${count}</span></button>`;

@@ -9,6 +9,52 @@
   <a href="https://jihooni97.github.io/Tiny-Loops/"><b>갤러리 열기 ↗</b></a> &nbsp;·&nbsp; <b>한국어</b> · <a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="#설치-방법">설치 방법</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">전체 다운로드 목록</a>
 </p>
 
+## ETHEREAL · 환영
+
+불씨가 날개로 피어나고, 푸른 군마가 번개로 변해요. 다섯 러너 모두 배경이 투명해서 메뉴 막대 색이 그대로 비쳐요.
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
+  <img width="360" src="runcat-phoenix-reborn/phoenix-reborn-preview.png" alt="불사조"><br>
+  <strong>불사조</strong><br>
+  <sub>불씨가 모여 불사조의 날개로 피어나요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/phoenix-reborn.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" valign="top" width="50%">
+  <img width="360" src="runcat-clockwork-heart/clockwork-heart-preview.png" alt="기계 심장"><br>
+  <strong>기계 심장</strong><br>
+  <sub>톱니바퀴가 돌고 루비가 맥박처럼 빛나요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/clockwork-heart.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+  <img width="360" src="runcat-nevermore/nevermore-preview.png" alt="그림자 까마귀"><br>
+  <strong>그림자 까마귀</strong><br>
+  <sub>흩어진 깃털이 붉은 눈의 까마귀로 변해요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/nevermore.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" valign="top" width="50%">
+  <img width="360" src="runcat-shattered-time/shattered-time-preview.png" alt="시간의 파편"><br>
+  <strong>시간의 파편</strong><br>
+  <sub>모래가 거꾸로 흐르며 깨진 모래시계가 되살아나요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/shattered-time.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+  <img width="360" src="runcat-thunder-stallion/thunder-stallion-preview.png" alt="뇌신의 군마"><br>
+  <strong>뇌신의 군마</strong><br>
+  <sub>푸른 군마가 질주하다 번개로 변해요.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/thunder-stallion.zip"><strong>↓ ZIP 다운로드</strong></a>
+</td>
+<td align="center" valign="middle" width="50%">
+  <a href="https://jihooni97.github.io/Tiny-Loops/#ethereal"><strong>갤러리에서 환영 5종 보기 ↗</strong></a>
+</td>
+</tr>
+</table>
+
 ## OMENS · 전조
 
 푸른 불꽃 속에서 깨어나는 해골 왕과 사막 너머의 우주를 만나보세요. [갤러리에서 전조 8종 보기 ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
@@ -261,10 +307,11 @@
 
 각 ZIP에는 한영 이름이 담긴 `metadata.json`과 72 × 36픽셀 PNG 30장이 들어 있어요. 저장소 루트에서 원하는 러너의 명령을 실행하세요.
 
-OMENS, Beyond Reality, 일식·월식 러너는 Python 3.10 이상에서 NumPy와 Pillow로 만들어요.
+ETHEREAL, OMENS, Beyond Reality, 일식·월식 러너는 Python 3.10 이상에서 NumPy와 Pillow로 만들어요.
 
 ```sh
 python3 -m pip install numpy "Pillow>=10"
+python3 make_ethereal.py
 python3 make_omens.py
 python3 make_beyond.py
 python3 make_eclipse.py

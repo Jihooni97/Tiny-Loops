@@ -9,6 +9,52 @@
   <a href="https://jihooni97.github.io/Tiny-Loops/"><b>Open gallery ↗</b></a> &nbsp;·&nbsp; <a href="README.md">한국어</a> · <b>English</b> &nbsp;·&nbsp; <a href="#installation">Installation</a> &nbsp;·&nbsp; <a href="https://github.com/Jihooni97/Tiny-Loops/releases/tag/v1.0.0">All downloads</a>
 </p>
 
+## ETHEREAL
+
+Embers grow wings and a stallion turns into lightning. All five runners have transparent backgrounds that let your menu bar show through.
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
+  <img width="360" src="runcat-phoenix-reborn/phoenix-reborn-preview.png" alt="Phoenix Reborn"><br>
+  <strong>Phoenix Reborn</strong><br>
+  <sub>Embers gather into wings of fire.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/phoenix-reborn.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" valign="top" width="50%">
+  <img width="360" src="runcat-clockwork-heart/clockwork-heart-preview.png" alt="Clockwork Heart"><br>
+  <strong>Clockwork Heart</strong><br>
+  <sub>A ruby pulses as brass gears turn.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/clockwork-heart.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+  <img width="360" src="runcat-nevermore/nevermore-preview.png" alt="Nevermore"><br>
+  <strong>Nevermore</strong><br>
+  <sub>Loose feathers form a red-eyed raven.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/nevermore.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" valign="top" width="50%">
+  <img width="360" src="runcat-shattered-time/shattered-time-preview.png" alt="Shattered Time"><br>
+  <strong>Shattered Time</strong><br>
+  <sub>Time rewinds and the hourglass mends.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/shattered-time.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%">
+  <img width="360" src="runcat-thunder-stallion/thunder-stallion-preview.png" alt="Thunder Stallion"><br>
+  <strong>Thunder Stallion</strong><br>
+  <sub>A galloping stallion turns into lightning.</sub><br><br>
+  <a href="https://github.com/Jihooni97/Tiny-Loops/releases/download/v1.0.0/thunder-stallion.zip"><strong>↓ Download ZIP</strong></a>
+</td>
+<td align="center" valign="middle" width="50%">
+  <a href="https://jihooni97.github.io/Tiny-Loops/#ethereal"><strong>View all five in the gallery ↗</strong></a>
+</td>
+</tr>
+</table>
+
 ## OMENS
 
 A king rises from blue flames. A desert doorway reveals another world. [Preview all eight scenes ↗](https://jihooni97.github.io/Tiny-Loops/#omens)
@@ -261,10 +307,11 @@ Both runners have transparent backgrounds. See them on light and dark menu bars 
 
 Each ZIP contains bilingual names in `metadata.json` and 30 PNG frames at 72 × 36 pixels. Run the commands from the repository root.
 
-To rebuild the OMENS, Beyond Reality and Eclipse runners, use Python 3.10+ with NumPy and Pillow.
+To rebuild the ETHEREAL, OMENS, Beyond Reality and Eclipse runners, use Python 3.10+ with NumPy and Pillow.
 
 ```sh
 python3 -m pip install numpy "Pillow>=10"
+python3 make_ethereal.py
 python3 make_omens.py
 python3 make_beyond.py
 python3 make_eclipse.py
